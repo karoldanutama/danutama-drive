@@ -5916,6 +5916,8 @@ In the supplied Delta screenshots my throttle is green, brake red, steering/spee
 | McLaren | Stowe | ~60% -> ~0% | +0.02s (SQ3) |
 | BMW | Luffield | ~70% -> ~30% | +0.01s (SQ7) |
 | BMW | Stowe | ~43% -> ~5% | +0.03s (SQ12) |
+| Ferrari | Luffield | ~67% hold, slight reduction | +0.01s (SQ6) |
+| Ferrari | Stowe | ~75% -> ~20% | +0.11s (SQ9) |
 
 - AMG Luffield: the reference also shows a throttle reduction. I reach full throttle earlier and recover some time downstream.
 - AMG Stowe: the correction follows brake release; my reference uses small additional brake inputs. The speed traces converge on exit.
@@ -5923,13 +5925,83 @@ In the supplied Delta screenshots my throttle is green, brake red, steering/spee
 - BMW Luffield: I retain partial throttle rather than fully lifting. The reference builds throttle more continuously; my exit speed briefly falls below the reference and the cumulative delta increases around the exit.
 - BMW Stowe: my lower peak, longer brake application remains recognizable relative to the reference. After releasing the brake, I introduce partial throttle, withdraw it and restore it. The reference reaches full throttle sooner; my speed is briefly lower before converging.
 
+- Ferrari Luffield: I hold approximately two-thirds throttle before committing to full throttle, with only a slight reduction. The reference picks up more throttle earlier. This is throttle restraint rather than a pronounced corrective lift.
+- Ferrari Stowe: I build to approximately 75%, withdraw to around 20%, then restore full throttle. The reference waits longer before initial pickup and reaches full throttle slightly earlier. My speed falls below the reference around the corner and the delta grows; the correction is not evidence of an optimal exit.
+
+#### Throttle Trace Sketches
+
+The following ASCII sketches summarize my green throttle traces after brake release. Vertical levels are approximate (25 percentage-point grid); horizontal spacing is schematic, not synchronized distance or time. The initial approach at full throttle is omitted. Slopes, dwell times and small oscillations are simplified.
+
+```text
+                         Pickup     Correction    Commitment
+                         |          |             |
+AMG / Luffield
+100% |                                    /---------
+ 75% |             /\                    /
+ 50% |            /  \                  /
+ 25% |           /    \                /
+  0% |__________/      \___/__________/
+     |--------------------------------------------->
+
+AMG / Stowe
+100% |                                      /-------
+ 75% |                                     /
+ 50% |             /\                     /
+ 25% |            /  \                   /
+  0% |___________/    \_________________/
+     |--------------------------------------------->
+
+McLaren / Stowe
+100% |                              /---------------
+ 75% |                             /
+ 50% |                  /\        /
+ 25% |              ___/  \      /
+  0% |_____________/       \____/
+     |--------------------------------------------->
+
+BMW / Luffield
+100% |                                  /-----------
+ 75% |             /----\              /
+ 50% |            /      \            /
+ 25% |           /        \__________/
+  0% |__________/
+     |--------------------------------------------->
+
+BMW / Stowe
+100% |                               /--------------
+ 75% |                              /
+ 50% |                 /\          /
+ 25% |                /  \        /
+  0% |_______________/    \______/
+     |--------------------------------------------->
+
+Ferrari / Luffield
+100% |                                  /-----------
+ 75% |             /-------------------/
+ 50% |            /
+ 25% |           /
+  0% |__________/
+     |--------------------------------------------->
+
+Ferrari / Stowe
+100% |                                   /----------
+ 75% |               /----\             /
+ 50% |              /      \           /
+ 25% |             /        \_________/
+  0% |____________/
+     |--------------------------------------------->
+                         Corner progression ->
+```
+
+The Ferrari examples are particularly important because it is my familiar primary car. The pronounced lift at Stowe is therefore not limited to unfamiliar platforms. At Luffield, the partial-throttle hold illustrates a related but distinct response: I can withhold additional torque rather than always withdrawing it sharply. Across all four cars, the traces support a broader throttle-control repertoire, with varying correction depth. They do not establish that every correction is necessary or faster than a better initial trajectory.
+
 The segment labels are tool-reported comparisons against different reference laps, not isolated measurements of the correction's benefit. Adjacent segments can show losses (e.g. BMW Stowe SQ13 +0.12s), so evaluate the entire exit and downstream delta rather than selecting only favorable segments. No yaw-rate or wheel-slip traces were supplied; the physical mechanism and causal contribution to pace remain hypotheses.
 
 ### Updated Working Model
 
 1. My historical strength remains early steering and progressive trail-brake release. The BMW Stowe brake trace suggests this has not disappeared.
 2. Rotation no longer needs to be fully established before throttle pickup. I can detect and correct an imperfect exit trajectory with throttle as well as steering and braking.
-3. The correction is not a fixed pedal sequence: its magnitude and duration vary across cars and corners.
+3. The correction is not a fixed pedal sequence: its magnitude and duration vary across cars and corners. The Ferrari Luffield example also shows partial-throttle restraint without a substantial lift.
 4. Reduced dependence on rearward brake bias and setup-induced rotation may be a consequence of a broader control repertoire, rather than a change in fundamental handling preference.
 5. Competitive racing and wet-weather experiments may have contributed to this development through repeated exposure to compromised trajectories and changing grip. I cannot identify when the skill emerged. Silverstone is where I noticed it, not necessarily where I acquired it.
 6. Historical dislike of the BMW and AMG should be reconsidered in light of current pace and extraction cost, without assuming qualifying results establish endurance suitability.
