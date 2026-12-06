@@ -5858,3 +5858,88 @@ Two Coach Dave Delta screenshots supplied after the initial journal entry provid
 4. Record the difference between **driver preference** (lazy steering), **observed trace** (gentle early buildup), **vehicle mechanism** (combined tyre demand), and **lap-time outcome** (first-apex gain, later-sequence loss).
 
 **Updated takeaway:** My natural early turn-in may originate from avoiding abrupt initial steering, rather than deliberately demanding early yaw. That habit can be useful, but its interaction with prolonged trail braking can leave time on the table in rapid direction changes.
+
+## 2026-12-06 — Silverstone: From Entry Rotation to Continuous Yaw Regulation
+
+### Session Context
+
+- Simulator: Le Mans Ultimate; Silverstone qualifying-pace practice on December 5–6, initially out of boredom and curiosity.
+- Cars: Ferrari 296 GT3, BMW M4 LMGT3, McLaren 720S GT3 Evo, Mercedes-AMG GT3 Evo.
+- Background: approximately three months of competitive racing with Octane Online Racing (OOR) and Evolution Racing & Development (ERD).
+- Method: Coach Dave Delta session history, comparison telemetry screenshots, subjective driving observations, and historical ERD qualifying results.
+
+### Unexpected Cross-Platform Pace
+
+Silverstone historically exposed my weaknesses. I did not expect to break two minutes, especially in the front-engine BMW and AMG, which I previously felt I had to fight.
+
+| Car | Recorded practice laps in supplied sessions | Best qualifying-pace lap | Gap to Ferrari |
+| --- | ---: | ---: | ---: |
+| Ferrari 296 | 44 | 1:59.641 | — |
+| BMW M4 | 27 | 1:59.642 | +0.001s |
+| McLaren 720S | 29 | 1:59.870 | +0.229s |
+| Mercedes-AMG | 19 | 1:59.865 | +0.224s |
+
+On October 15, my ERD Silverstone qualifying result was P7 with a 2:00.206, +0.497s behind Declan Aus (1:59.709). My new Ferrari best is 0.565s faster, 51 days later. All four practice bests beat my October qualifying time.
+
+The AMG session history is particularly revealing: my previous recorded AMG session was October 2 at Road Atlanta (33 laps, 1:19.911). After **65 days without a recorded AMG session**, I returned to the car and broke two minutes at Silverstone within a 19-lap session. This is consistent with skill transfer rather than recent AMG-specific practice.
+
+These are qualifying-pace practice results, not race-pace or endurance findings. Conditions, BoP, physics, setup, layout and session pressure may differ; the 0.229s spread is descriptive rather than a controlled comparison. The supplied McLaren telemetry identifies the ELMS layout, whereas the BMW and AMG examples identify WEC.
+
+### Setup Learning — Reconsidering Frontward Bias
+
+I used Coach Dave aggressive qualifying baselines for the McLaren and AMG, with relatively small changes:
+
+- McLaren rear ride height: 7.8 -> 7.6 cm, to reduce unwanted rear movement during Maggotts–Becketts and other fast direction changes.
+- McLaren brake bias: 47 -> 48.5%; ABS: 9 -> 6 (my interpretation: understeer-oriented to more balanced).
+- AMG brake bias: 49 -> 51.5%, because the rear felt too free.
+
+The striking observation is that I can now operate more front-biased cars, despite the front push and ABS activity documented in my November 14 experiment. I do not yet know whether my braking timing, steering overlap, setup compatibility or other factors explain the difference.
+
+I also tried [Setup IQ](https://coachdaveacademy.com/tutorials/how-to-use-setup-iq-delta/) on the BMW. The recommended setup made the rear more planted, but I disliked the resulting exit understeer at Stowe. I understand why additional stability might be useful at Vale, where the rear felt close to drifting, but I now prefer some controllable rear movement at Stowe, The Loop and Luffield. The exact Setup IQ parameter changes and their individual effects remain unverified.
+
+### Driving Style Learning — Corrective Throttle Lift
+
+When I feel the car loading rearward and the exit trajectory risks running wide, I intentionally withdraw throttle abruptly, then progressively reapply it as the car rotates toward the intended exit. I noticed myself doing this in all four cars.
+
+This is a change from my earlier preference to finish rotation before the apex and then commit to acceleration with a planted rear. It also complements my November 14 observation at Beausset, where I added throttle to calm excessive rotation.
+
+My working mechanism is that withdrawing torque reduces rearward longitudinal load transfer and changes combined tyre demand and driveline behavior, potentially restoring turning authority. Reapplication can then stabilize the car and resume acceleration. The response depends on speed, grip, differential, engine braking and aero balance; throttle reduction is not universally beneficial.
+
+### Telemetry Evidence — Stowe and Luffield
+
+In the supplied Delta screenshots my throttle is green, brake red, steering/speed blue, and the reference traces yellow. The following pedal values are visual estimates, not raw telemetry measurements.
+
+| Car | Corner | Initial throttle -> corrective minimum | Displayed segment delta |
+| --- | --- | --- | ---: |
+| AMG | Luffield | ~65% -> ~5% | -0.21s (SQ7) |
+| AMG | Stowe | ~58% -> ~0% | -0.01s (SQ10) |
+| McLaren | Stowe | ~60% -> ~0% | +0.02s (SQ3) |
+| BMW | Luffield | ~70% -> ~30% | +0.01s (SQ7) |
+| BMW | Stowe | ~43% -> ~5% | +0.03s (SQ12) |
+
+- AMG Luffield: the reference also shows a throttle reduction. I reach full throttle earlier and recover some time downstream.
+- AMG Stowe: the correction follows brake release; my reference uses small additional brake inputs. The speed traces converge on exit.
+- McLaren Stowe: the lift is brief, with almost immediate throttle restoration; the reference largely waits before committing.
+- BMW Luffield: I retain partial throttle rather than fully lifting. The reference builds throttle more continuously; my exit speed briefly falls below the reference and the cumulative delta increases around the exit.
+- BMW Stowe: my lower peak, longer brake application remains recognizable relative to the reference. After releasing the brake, I introduce partial throttle, withdraw it and restore it. The reference reaches full throttle sooner; my speed is briefly lower before converging.
+
+The segment labels are tool-reported comparisons against different reference laps, not isolated measurements of the correction's benefit. Adjacent segments can show losses (e.g. BMW Stowe SQ13 +0.12s), so evaluate the entire exit and downstream delta rather than selecting only favorable segments. No yaw-rate or wheel-slip traces were supplied; the physical mechanism and causal contribution to pace remain hypotheses.
+
+### Updated Working Model
+
+1. My historical strength remains early steering and progressive trail-brake release. The BMW Stowe brake trace suggests this has not disappeared.
+2. Rotation no longer needs to be fully established before throttle pickup. I can detect and correct an imperfect exit trajectory with throttle as well as steering and braking.
+3. The correction is not a fixed pedal sequence: its magnitude and duration vary across cars and corners.
+4. Reduced dependence on rearward brake bias and setup-induced rotation may be a consequence of a broader control repertoire, rather than a change in fundamental handling preference.
+5. Competitive racing and wet-weather experiments may have contributed to this development through repeated exposure to compromised trajectories and changing grip. I cannot identify when the skill emerged. Silverstone is where I noticed it, not necessarily where I acquired it.
+6. Historical dislike of the BMW and AMG should be reconsidered in light of current pace and extraction cost, without assuming qualifying results establish endurance suitability.
+
+### Next Tests
+
+1. Compare historical and current Silverstone telemetry in the same car, layout and conditions, including throttle, brake, steering, yaw rate, lateral acceleration, wheel speeds and TC/ABS activity.
+2. Test whether earlier, smaller throttle adjustments can avoid the corrective lift while preserving rotation and improving downstream delta.
+3. Compare repeated clean laps with and without the correction, not just selected best laps.
+4. Re-evaluate BMW and AMG race pace, tyre degradation, fatigue and consistency before changing my primary race car.
+5. Record the exact BMW Setup IQ changes and isolate their effects on Stowe exit rotation versus Vale stability.
+
+**Core takeaway:** I used to rely heavily on braking to generate rotation before the apex. I am now learning to regulate rotation throughout the corner using both pedals. The unexpected cross-car pace convergence and the repeated throttle corrections suggest transferable driver development, but the precise causal mechanism and endurance benefits remain to be validated.
