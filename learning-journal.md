@@ -6021,7 +6021,7 @@ The segment labels are tool-reported comparisons against different reference lap
 ### Session Context
 
 - Simulator: Le Mans Ultimate.
-- Track: Circuit de la Sarthe — Mulsanne straight layout, without the two Mulsanne chicanes; my first-ever session on this layout.
+- Track: Circuit de la Sarthe — Mulsanne straight layout, without the two Mulsanne chicanes; my first-ever driving experience at Le Mans in any layout, not merely my first session without chicanes.
 - Car: Ferrari 296 GT3 (2023).
 - Session type: qualifying-pace practice, not race-pace practice.
 - Duration: approximately 15:15–18:30 (3 hours 15 minutes), 50 recorded laps across three sessions.
@@ -6078,7 +6078,7 @@ Using Ohne Speed's Silverstone class-average Hotlap/Q benchmark of 1:57.660, yes
 | Silverstone / McLaren | 1:59.870 | 101.88% |
 | Le Mans straight / Ferrari | 3:41.624 | 101.57% |
 
-Yesterday I discovered comparable pace across different vehicle platforms at a familiar, historically difficult circuit. Today I reached a similar relative pace envelope on an unfamiliar layout after one afternoon. This is consistent with transferable driving skill, but does not isolate the contribution of the throttle-based balance regulation documented yesterday; no corner telemetry from today's session was supplied.
+Yesterday I discovered comparable pace across different vehicle platforms at a familiar, historically difficult circuit. Today I reached a similar relative pace envelope at an entirely unfamiliar circuit after one afternoon, with no prior driving experience on any Le Mans layout. This is consistent with transferable driving skill, but does not isolate the contribution of the throttle-based balance regulation documented yesterday; no corner telemetry from today's session was supplied.
 
 ### Braking — Open Hardware Question
 
