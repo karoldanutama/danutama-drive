@@ -6015,3 +6015,92 @@ The segment labels are tool-reported comparisons against different reference lap
 5. Record the exact BMW Setup IQ changes and isolate their effects on Stowe exit rotation versus Vale stability.
 
 **Core takeaway:** I used to rely heavily on braking to generate rotation before the apex. I am now learning to regulate rotation throughout the corner using both pedals. The unexpected cross-car pace convergence and the repeated throttle corrections suggest transferable driver development, but the precise causal mechanism and endurance benefits remain to be validated.
+
+## 2026-12-07 — Le Mans (Mulsanne Straight): Circuit Acquisition and Concentration
+
+### Session Context
+
+- Simulator: Le Mans Ultimate.
+- Track: Circuit de la Sarthe — Mulsanne straight layout, without the two Mulsanne chicanes; my first-ever session on this layout.
+- Car: Ferrari 296 GT3 (2023).
+- Session type: qualifying-pace practice, not race-pace practice.
+- Duration: approximately 15:15–18:30 (3 hours 15 minutes), 50 recorded laps across three sessions.
+- Evidence: Coach Dave Delta session history, TrackTitan leaderboard screenshot, and Ohne Speed's LMU lap-time spreadsheet updated December 1, 2026.
+
+### Session Progression
+
+This was one of my most gruelling practice sessions. Getting a clean lap was particularly difficult: either I made a driving mistake or exceeded track limits. The long lap made each failed attempt expensive in practice time.
+
+| Session start | Recorded laps | Best lap | Delta-reported average | Average minus best |
+| --- | ---: | ---: | ---: | ---: |
+| 15:19 | 26 | 3:42.998 | 3:59.547 | 16.549s |
+| 17:10 | 14 | 3:42.390 | 3:43.386 | 0.996s |
+| 18:01 | 10 | 3:41.624 | 3:42.296 | 0.672s |
+
+My best improved by 1.374s from the first to the final session. The narrowing average-to-best gap is encouraging, but I do not know which laps Delta includes in its averages. Recorded lap counts are not necessarily clean or completed lap counts, so these figures do not establish a clean-lap rate or race-stint consistency.
+
+### Benchmarking — TrackTitan vs Ohne Speed
+
+TrackTitan placed my 3:41.624 at P4 of 135 Ferrari entries (top 3%), 0.624s or 0.282% behind the displayed leader, Garythegoat (3:41.000). I was 0.414s behind P3 and 0.840s ahead of P5.
+
+Using that fixed leaderboard benchmark, my progression was:
+
+```text
+Gap to TrackTitan leader (shorter is better)
+Session 1 |####################| +1.998s
+Session 2 |##############      | +1.390s
+Session 3 |######              | +0.624s
+```
+
+The leaderboard is a useful secondary measure, but its coverage is limited and its selected versions and conditions are not controlled. It should not be interpreted as a global ranking against esports drivers.
+
+Ohne Speed's periodic multi-car benchmark provides a more demanding reference. The supplied spreadsheet distinguishes Hotlap/Q class-average pace from race-pace categories. For Circuit de la Sarthe (straight), patch 1.4+:
+
+| Benchmark | Lap time | My qualifying PB minus benchmark |
+| --- | ---: | ---: |
+| Fastest qualifying car — AMG (v1.43) | 3:37.910 | +3.714s |
+| Class-average Hotlap/Q | 3:38.200 | +3.424s |
+| Alien race pace (~100%) | 3:39.290 | +2.334s |
+| Competitive race pace (101%) | 3:41.490 | +0.134s |
+| Good race pace (102%) | 3:43.680 | -2.056s |
+
+My qualifying PB is **101.57% of the class-average qualifying benchmark**. I cannot classify my race pace from this session: fuel load, tyre degradation and sustained execution under race conditions have not been tested. The benchmark is multi-car rather than Ferrari-specific, and conditions and versions may differ.
+
+### Connection to December 6 — Transferable Performance
+
+Using Ohne Speed's Silverstone class-average Hotlap/Q benchmark of 1:57.660, yesterday's four-car results were:
+
+| Track / car | Qualifying PB | Relative to class-average Hotlap/Q |
+| --- | ---: | ---: |
+| Silverstone / Ferrari | 1:59.641 | 101.68% |
+| Silverstone / BMW | 1:59.642 | 101.68% |
+| Silverstone / AMG | 1:59.865 | 101.87% |
+| Silverstone / McLaren | 1:59.870 | 101.88% |
+| Le Mans straight / Ferrari | 3:41.624 | 101.57% |
+
+Yesterday I discovered comparable pace across different vehicle platforms at a familiar, historically difficult circuit. Today I reached a similar relative pace envelope on an unfamiliar layout after one afternoon. This is consistent with transferable driving skill, but does not isolate the contribution of the throttle-based balance regulation documented yesterday; no corner telemetry from today's session was supplied.
+
+### Braking — Open Hardware Question
+
+Reviewing yesterday's Silverstone brake traces, I noticed that my initial pressure buildup is slower than the reference drivers'. My brake is calibrated to approximately 65 kgf for 100% input, which feels demanding. I do not yet know whether the slower buildup is caused by calibration, physical effort, technique, or deliberate braking strategy. Today's long session reinforces the value of investigating fatigue, but I have no evidence that brake force caused today's mistakes.
+
+### Endurance Learning — Different Forms of Difficulty
+
+The session gave me a better appreciation of why Le Mans, Sebring and Daytona form the endurance Triple Crown.
+
+- Le Mans: I can underdrive Indianapolis, treat Arnage as a straightforward low-speed corner and take a safer approach through the Porsche Curves. The primary challenge for me is sustaining concentration and respecting track limits across long laps.
+- Daytona: the Bus Stop demands repeated precision. Errors compromise the following banking and straight, and several consecutive mistakes can be competitively expensive. The short, closely contested infield feels like close-quarters combat.
+- Sebring: the surface and bumps introduce mechanical disturbances that demand continuous adaptation.
+- Spa 24 (honorable mention): unlike the multiclass Triple Crown races, it is a GT3 event. In stable dry conditions, a safer approach can still be fast, particularly in long loaded corners. Changing weather is what makes it especially challenging.
+
+These are my subjective circuit assessments, not measured comparative race results. Le Mans practice used the no-chicane layout, unlike the modern 24-hour race layout.
+
+### Next Tests
+
+1. Return after rest and measure how quickly I can reproduce today's pace, rather than relying on another three-hour practice block.
+2. Track clean completed laps, invalidations and driving mistakes separately from best lap and session average.
+3. Run a representative race-fuel stint and compare sustained pace with Ohne Speed's race-pace benchmarks.
+4. Test a lower brake-force calibration (e.g. 55 kgf versus 65 kgf) under comparable conditions, measuring time to reach 90% input, braking consistency and trail-brake precision before deciding whether to change it.
+5. Review Le Mans telemetry to identify whether throttle-based balance corrections and initial braking behavior transfer to this layout.
+
+**Core takeaway:** Yesterday's Silverstone session showed that my performance was becoming less car-dependent. Today's Le Mans session suggests it may also be becoming less circuit-dependent. The next challenge is not simply finding a faster lap, but delivering competitive pace repeatedly with sufficient concentration, clean execution and sustainable effort.
