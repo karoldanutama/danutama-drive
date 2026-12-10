@@ -6104,3 +6104,193 @@ These are my subjective circuit assessments, not measured comparative race resul
 5. Review Le Mans telemetry to identify whether throttle-based balance corrections and initial braking behavior transfer to this layout.
 
 **Core takeaway:** Yesterday's Silverstone session showed that my performance was becoming less car-dependent. Today's Le Mans session suggests it may also be becoming less circuit-dependent. The next challenge is not simply finding a faster lap, but delivering competitive pace repeatedly with sufficient concentration, clean execution and sustainable effort.
+## 2026-12-08 — Le Mans: Modern Layout and Repeatability
+
+### Session Context
+
+- Simulator: Le Mans Ultimate; Ferrari 296 GT3 (2023), standard Circuit de la Sarthe layout with both Mulsanne chicanes.
+- Evidence: Coach Dave Delta session history and my driving observations.
+- The previous day's no-chicane practice established circuit familiarity, but the new braking zones and their exits required additional adaptation.
+
+| Car | Recorded laps | Best lap | Delta-reported average |
+| --- | ---: | ---: | ---: |
+| Ferrari 296 GT3 | 40 | 3:57.952 | 4:01.143 |
+| Garage 56 Camaro ZL1 | 8 | 4:09.059 | 4:05.103 |
+
+### Concentration and Repeatability
+
+I was stuck near the 3:58.9 mark before breaking through to 3:57.952. I also recorded an approximately 3:57.5 attempt that was invalidated at Corvette Curve. It is evidence of potential, not a valid personal best.
+
+The difficult part was repeating the execution. On some laps I improved the delta before the Porsche Curves, then made a mistake or exceeded track limits. A failed attempt on this circuit costs nearly four minutes, and repeated failures affected my mood and concentration. By the end I was too tired to keep chasing the improvement productively.
+
+The Delta averages are descriptive only: I do not know how incomplete or invalid laps are treated (the Camaro average is even faster than its displayed best). I cannot infer a clean-lap rate from these figures.
+
+### Garage 56 — Straight-Line Speed versus Stopping Distance
+
+The newly released Camaro was an interesting contrast. I saw approximately 315 km/h before the first Mulsanne chicane, and the Porsche Curves felt surprisingly manageable. The braking distance, however, felt disproportionately long. Lockup was manageable; stopping was the problem.
+
+This was a subjective eight-lap exploration, not an objective brake-performance comparison. Approach speed alone increases the required energy dissipation and can lengthen stopping distance despite capable brakes. Tyres, aero, brake balance and technique could also contribute; no braking telemetry was supplied.
+
+### Next Tests
+
+1. Return to the standard layout when fresh and measure clean-lap repeatability rather than chasing another isolated PB.
+2. Compare braking and minimum-speed traces at the Mulsanne chicanes and Porsche Curves.
+3. Separate invalidations, spins and incomplete laps from valid-lap statistics.
+
+**Core takeaway:** Learning the layout and setting a competitive lap are not the same as executing that lap repeatedly. Le Mans exposes the cost of concentration lapses, while Garage 56 illustrates why braking references must be recalibrated for each vehicle.
+
+## 2026-12-09 — Watkins Glen: First Exploration of Hypercars
+
+### Session Context
+
+- Simulator: Le Mans Ultimate; Watkins Glen International, newly released in v1.5.
+- First experience driving Hypercars, as well as first experience at Watkins Glen.
+- Cars: Ferrari 499P (2023) and Aston Martin Valkyrie (2025).
+- Evidence: Coach Dave Delta session history, my observations, TrackTitan ideal-lap estimate, and a reported HYMO 499P benchmark of 1:31.500.
+
+| Session start | Car | Recorded laps | Best lap | Delta-reported average |
+| --- | --- | ---: | ---: | ---: |
+| 15:01 | Ferrari 499P | 49 | 1:34.920 | 1:37.478 |
+| 16:28 | Aston Martin Valkyrie | 17 | 1:35.494 | 1:36.691 |
+| 16:57 | Ferrari 499P | 45 | 1:34.197 | 1:35.761 |
+
+### Adaptation — Trusting Aero and Recalibrating Braking
+
+I anticipated lockups from the absence of ABS, but found them manageable. Instead, I needed to brake earlier than expected and overcome my reluctance to carry high lateral loads and accelerate under them.
+
+The Outer Loop was especially revealing: I could brake briefly, coast briefly, then commit aggressively to throttle after the apex while still cornering. This felt unlike the cautious throttle application I am accustomed to in GT3.
+
+My working model is that the larger aerodynamic grip envelope permits greater combined tyre demand at speed. Downforce increases approximately with speed squared at fixed aero coefficients, but cornering demand also rises with speed; faster is not automatically safer. The 499P's speed-dependent front hybrid deployment may contribute to exit traction, although I have no deployment or wheel-slip traces to establish its role.
+
+### Benchmarking
+
+| Reference | Lap time | Relative to HYMO |
+| --- | ---: | ---: |
+| HYMO benchmark (reported) | 1:31.500 | 100.00% |
+| 102% target | 1:33.330 | 102.00% |
+| TrackTitan ideal lap (reported) | 1:33.700 | 102.40% |
+| First 499P session | 1:34.920 | 103.74% |
+| Second 499P session | 1:34.197 | 102.95% |
+
+I improved by 0.723s between the two 499P sessions. The ideal lap suggests approximately half a second of unrealized potential, but is not a completed lap. Benchmark conditions, setup and fuel are not controlled; the Valkyrie has no equivalent reference here.
+
+### Physical Workload
+
+The steering felt markedly heavier and more tiring than GT3 at Silverstone, even though Watkins Glen felt flowing rather than dominated by rapid direction changes. This reinforced my previous impression that prototypes are physically demanding. The simulator's FFB scaling, steering geometry and actual simulated loads have not been separated, so the experience cannot establish real-world steering torque.
+
+### Next Tests
+
+1. Repeat a shorter 499P session when fresh and measure consecutive clean laps.
+2. Compare corner speed, throttle timing, steering load and hybrid deployment against the reference if telemetry is available.
+3. Assess whether an appropriate FFB adjustment reduces fatigue without sacrificing useful feedback.
+
+**Core takeaway:** My braking and general vehicle-control skills transfer to Hypercars, but trusting aerodynamic grip and sustaining the physical workload require additional adaptation. Peak pace alone does not establish endurance suitability.
+
+## 2026-12-10 — Watkins Glen: Transferable Skills and Decisive Throttle Commitment
+
+### Session Context
+
+- Simulator: Le Mans Ultimate.
+- Ferrari 296 GT3 at Watkins Glen (practice, qualifying and race), a return to Le Mans, and a second day exploring the Ferrari 499P.
+- Evidence: Coach Dave Delta session history, TrackTitan dry/medium Ferrari leaderboard, and my driving observations.
+
+| Session start | Circuit / car | Type | Recorded laps | Best lap | Delta-reported average |
+| --- | --- | --- | ---: | ---: | ---: |
+| 08:55 | Watkins Glen / 296 | Practice | 34 | 1:46.487 | 1:47.118 |
+| 12:13 | Watkins Glen / 296 | Practice | 25 | 1:46.159 | 1:47.752 |
+| 13:09 | Watkins Glen / 296 | Qualifying | 6 | 1:46.477 | 1:47.157 |
+| 13:23 | Watkins Glen / 296 | Race | 11 | 1:47.331 | 1:37.763 |
+| 15:22 | Le Mans / 296 | Practice | 19 | 4:03.932 | 4:13.232 |
+| 18:17 | Watkins Glen / 499P | Practice | 33 | 1:33.867 | 1:37.940 |
+
+The race average is anomalously faster than the displayed best; it should not be used to evaluate race pace without understanding Delta's aggregation. The Le Mans session conditions are unspecified, so its slower PB is not evidence of regression.
+
+### Benchmarking — Andrew McWilliam rather than Percentile
+
+My preferred Watkins Glen GT3 reference is Andrew McWilliam (AndrewMcW), whose 1:44.435 on TrackTitan I consider comparable in standard to Ohne Speed's table. I care more about the gap to a credible esports benchmark than my percentile in a new and evolving leaderboard.
+
+| Reference | Lap time | Gap to Andrew | Relative pace |
+| --- | ---: | ---: | ---: |
+| Andrew McWilliam | 1:44.435 | — | 100.00% |
+| 101.5% threshold | 1:46.002 | +1.567s | 101.50% |
+| First GT3 practice | 1:46.487 | +2.052s | 101.96% |
+| Second GT3 practice | 1:46.159 | +1.724s | 101.65% |
+| 102% threshold | 1:46.524 | +2.089s | 102.00% |
+
+I reached my usual 102% target in the first 34 GT3 laps and improved by 0.328s in the second session. I had already recorded 111 Hypercar laps at Watkins Glen the previous day, so this was my first GT3 practice there, not my first circuit exposure. The benchmark is car-specific, unlike Ohne's class-average qualifying reference used earlier in the journal. Their equivalence is my working assessment rather than a verified calibration; conditions are not controlled.
+
+### Why Watkins Glen Feels Like Lusail
+
+Watkins Glen felt far easier to acquire than Daytona, Laguna Seca or Road Atlanta. ERD colleagues described Watkins Glen as the best circuit in LMU but rejected my comparison with Lusail, which they consider mundane, bland and flat.
+
+My comparison concerns control inputs rather than geography. Both circuits reward managing weight transfer and rotation using throttle, then committing decisively once the desired rotation is achieved. Watkins Glen adds banking and elevation, and its corner sequences feel more visually distinctive.
+
+The lesson extends December 6's corrective throttle lift: at Silverstone I noticed I could withdraw torque to regulate yaw after initial throttle pickup. Here I noticed that being too cautious about restoring throttle after rotation can cost several tenths. I need to distinguish the balance-management phase from the acceleration phase.
+
+```text
+                 Balance / rotation       Commitment
+100% |                                    /---------
+ 75% |              /\                  /
+ 50% |             /  \                /
+ 25% |            /    \______________/
+  0% |___________/
+     |---------------------------------------------->
+                      Corner progression
+```
+
+This is a schematic of the idea, not measured Watkins Glen telemetry. It does not prescribe an obligatory lift or abrupt throttle application at every exit. The right moment depends on trajectory, remaining steering demand, tyre grip and TC intervention. Aggressive application before the car is ready can cost time or cause instability.
+
+### Hypercar Reattempt — Peak Pace versus Sustainable Pace
+
+I improved the 499P PB from 1:34.197 to 1:33.867 (102.59% of the reported HYMO benchmark), only 0.167s slower than yesterday's ideal lap and 0.537s away from 102%.
+
+The PB came on lap 13. After that I experienced crashes, spins or track-limit invalidations. I had already recorded 95 laps across five sessions before this 33-lap Hypercar session. Cumulative concentration and physical fatigue are plausible contributors, as is overdriving while chasing additional time, but there is insufficient evidence to isolate the cause.
+
+After 127 recorded laps in the 499P and 17 in the Valkyrie across two days, I find Hypercars tempting to explore but not the category I want to compete in. I enjoy my 296 GT3 sessions substantially more. The prototype experience remains useful as a way to explore aerodynamic grip and broaden my driving understanding without changing my competitive platform.
+
+### Next Tests
+
+1. Compare throttle pickup, corrective lifts, steering unwind, exit speed and TC activity against Andrew's lap where available.
+2. Test earlier decisive commitment only when the trajectory and combined grip allow it; judge the downstream delta rather than pedal aggression itself.
+3. Revisit a historically difficult circuit and compare time to regain competitive pace, accounting for prior familiarity and version changes.
+4. Separate clean-lap rate, valid-lap pace and fatigue indicators from PBs in both classes.
+5. Retain the 296 GT3 as my competition car and use shorter Hypercar sessions for exploration.
+
+**Core takeaway:** My throttle-control repertoire is expanding from correcting rotation to recognizing when to stop correcting and commit to acceleration. Watkins Glen's suitability and prior Hypercar exposure helped my learning, while the rapid return to competitive GT3 pace is consistent with transferable skill. The 499P experience also clarified the distinction between a car I enjoy exploring and a car I enjoy racing.
+
+## 2026-12-10 — Weekly Retrospective: From Circuit Mastery to Transferable Vehicle Control
+
+### Training Volume — December 5–10
+
+The supplied session-history screenshot shows the following recorded activity. This is the visible subset, not necessarily the complete week's training; the December 6 journal includes additional Ferrari laps not shown in this screenshot.
+
+| Date | Focus | Visible sessions | Recorded laps |
+| --- | --- | ---: | ---: |
+| Dec 5 | Silverstone GT3 | 1 | 10 |
+| Dec 6 | Silverstone multi-car GT3 | 6 | 82 |
+| Dec 7 | Le Mans straight layout | 3 | 50 |
+| Dec 8 | Le Mans standard layout / Garage 56 | 2 | 48 |
+| Dec 9 | Watkins Glen Hypercars | 3 | 111 |
+| Dec 10 | Watkins Glen / Le Mans | 6 | 128 |
+| Total | Seven cars, three circuits | 21 | 429 |
+
+The visible activity comprises 92 Silverstone laps, 117 Le Mans laps and 220 Watkins Glen laps. Recorded laps are not necessarily valid or complete. Actual seat time cannot be reliably reconstructed from the displayed averages alone.
+
+### Learning Progression
+
+| Date | Main learning |
+| --- | --- |
+| Dec 6 | Continuous yaw regulation using throttle across GT3 architectures. |
+| Dec 7 | Circuit acquisition, long-lap concentration and benchmark transfer. |
+| Dec 8 | Repeatability at the modern Le Mans layout; braking-distance adaptation in Garage 56. |
+| Dec 9 | Trusting aerodynamic grip, adapting braking references and experiencing prototype workload. |
+| Dec 10 | Decisive throttle commitment, rapid GT3 adaptation and preference for sustainable competition pace. |
+
+The December 6–7 entries already document the cross-car Silverstone and first Le Mans breakthroughs. The subsequent sessions extend those lessons rather than replacing them. My best relative GT3 qualifying pace at Silverstone (101.68% against Ohne's class-average reference), Le Mans straight (101.57%) and Watkins Glen (101.65% against Andrew's Ferrari-specific reference) falls within a similar range, though the benchmarks and conditions differ.
+
+The question is no longer solely whether I can reach 102%, but how quickly I can reach it, how consistently I can reproduce it, and how much effort it requires. My rapid Watkins Glen adaptation may reflect both driver development and a circuit that suits my style. These observations do not isolate either factor.
+
+I also recognize that curiosity about faster machinery does not require a change of competitive category. The Ferrari 296 remains my preferred endurance platform. Hypercar sessions can broaden my understanding of vehicle dynamics without becoming my competitive focus.
+
+**Core takeaway:** This week I practiced several distinct forms of vehicle control and concentration. The most valuable outcome is the growing ability to transfer techniques between cars and circuits, while recognizing that sustainable performance and enjoyment matter more to my racing than an isolated faster lap.
+
