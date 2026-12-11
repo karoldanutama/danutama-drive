@@ -10,5 +10,5 @@
 "2026-12-11","","Interlagos","","Ferrari 296 GT3","Dry","Medium","94537","93287","AndrewMcW","TrackTitan","","7","730","93287","","recorded","",""
 "2026-12-11","","Imola","","Ferrari 296 GT3","Dry","Medium","103503","101891","Tortellinii","TrackTitan","","29","907","101891","","recorded","",""
 "2026-12-11","","Lusail","","McLaren 720S Evo LMGT3","Dry","Medium","116282","113783","Dominik Blajer","TrackTitan","","2","64","113783","","recorded","","Separate car cohort"
-"2026-12-11","","Monza","","Ferrari 296 GT3","Dry","Medium",,"108791","Marin Bessiere","TrackTitan adjusted","",,"1300","106366","3.25","provisional","","Reported raw gap 3.25%; raw leader inferred 106366 ms; special-event contamination reported by driver; exact PB absent; adjusted reference not independently verified"
+"2026-12-11","","Monza","","Ferrari 296 GT3","Dry","Medium",,"108330","Ohne Speed","Ohne Speed table","",,"1300","106366","3.25","provisional","","100% reference supplied by driver; raw TrackTitan leader inferred 106366 ms; Modificata special-event contamination reported by driver; Marin Bessiere 108791 ms confirmed legitimate TrackTitan P1 by driver but not selected as reference; exact PB absent"
 "2026-12-11","","Circuit of the Americas","","Ferrari 296 GT3","Dry","Medium","127616","125330","AndrewMcW","TrackTitan","","6","273","125330","","recorded","",""
