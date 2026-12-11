@@ -1,6 +1,6 @@
 # Evidence index — December 10–11, 2026
 
-Source: user-supplied TrackTitan leaderboard screenshots in the December 10–11 conversation. Binary files are not archived in this PR; the connector workflow used here writes UTF-8 text. Captures cover Watkins Glen, Sebring, Daytona, Spa, Barcelona, Fuji, Lusail, Road Atlanta, Laguna Seca, Interlagos, Imola, Monza and COTA. Monza's exact PB is not visible. The driver confirmed Marin Bessiere as the legitimate TrackTitan P1 but subsequently selected Ohne Speed's 1:48.330 (100%) reference, supplied in the conversation; the original Ohne table was not archived.
+Source: user-supplied TrackTitan leaderboard screenshots in the December 10–11 conversation. Binary files are not archived in this PR; the connector workflow used here writes UTF-8 text. Captures cover Watkins Glen, Sebring, Daytona, Spa, Barcelona, Fuji, Lusail, Road Atlanta, Laguna Seca, Interlagos, Imola, Monza and COTA. Monza: exact PB 1:49.824 supplied by the driver. Community confirmation supplied by the driver identifies Dennis Schoeniger as original P1; screenshot image(20261211-024920).png shows his EP-tagged 1:48.354. Ohne Speed 1:48.330 is a secondary reference supplied in conversation; original table not archived.
 
 Original desktop batch filenames (confirm against images before archiving):
 - image(20261211-021022).png
