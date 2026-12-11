@@ -6294,3 +6294,9 @@ I also recognize that curiosity about faster machinery does not require a change
 
 **Core takeaway:** This week I practiced several distinct forms of vehicle control and concentration. The most valuable outcome is the growing ability to transfer techniques between cars and circuits, while recognizing that sustainable performance and enjoyment matter more to my racing than an isolated faster lap.
 
+
+## 2026-12-11 — Auditing My Relative Pace
+
+After reviewing TrackTitan results across multiple circuits, I realized that my subjective assessment of circuit strengths and weaknesses may not reflect my recorded competitive pace. My ten exact Ferrari-specific comparisons average 101.60% of their respective references, with nine within 102%. These are historical PB comparisons, not controlled current race-pace measurements.
+
+I have established a separate [performance dataset](performance/README.md) and [initial quantitative assessment](performance/assessments/2026-12-11.md) to track this longitudinally. Monza remains provisional because of reported special-event contamination and a missing exact PB; Lusail's McLaren result is kept separate.
