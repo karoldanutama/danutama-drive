@@ -6300,3 +6300,25 @@ I also recognize that curiosity about faster machinery does not require a change
 After reviewing TrackTitan results across multiple circuits, I realized that my subjective assessment of circuit strengths and weaknesses may not reflect my recorded competitive pace. My twelve exact Ferrari-specific comparisons average 101.60% of their respective references, with eleven within 102%. These are historical PB comparisons, not controlled current race-pace measurements.
 
 I have established a separate [performance dataset](performance/README.md) and [initial quantitative assessment](performance/assessments/2026-12-11.md) to track this longitudinally. Monza uses Dennis Schoeniger's 1:48.354 as an adjusted TrackTitan reference based on community confirmation of original P1 before special-event contamination. My exact PB is 1:49.824; Ohne Speed's 1:48.330 is a secondary cross-check. Lusail's McLaren result is also kept separate.
+
+## 2026-12-12 — Watkins Glen: Cross-Platform Rotation and Sensory Recalibration
+
+I tested Ferrari 296 (1:46.159), McLaren 720S (1:46.343) and BMW M4 (1:46.351). Against Andrew McWilliam in the same cars I was at 101.65%, 101.74% and 101.80%; Luke Whitehead's Coach Dave references independently give a similar picture. Removing the onboard-video filter did not change those reference times. See the [cross-platform assessment](performance/assessments/2026-12-14-watkins-glen.md) for the comparisons.
+
+S2, from after the Bus Stop to before the Heel, consists of three winding corners of the kind I used to struggle with at Silverstone. I now accept rotation while applying throttle. Feeling the car rotate with the steering nearly straight used to trigger a strong alarm response; now I recognize controlled rotation as useful feedback, and in these corners its absence can signal that I have lost the rotation I wanted. This is subjective feedback, not measured yaw or sideslip, and neutral steering is not universally optimal.
+
+I use the abrupt throttle lift from Stowe at the Outer Loop, although it feels harder to induce rotation there. My hypothesis is that banking provides additional support; tyre loading, speed, differential and aero may also matter. An inside-kerb tuck sometimes helps the car tighten its line, reminiscent of Takumi's gutter technique in Initial D. It is a bonus, not a mandatory or fully repeatable technique. I can also use a small brake brush, particularly in the BMW. I used to regard braking mid-corner as intrinsically slower, but waiting passively for rotation can cost more than a brief speed sacrifice followed by earlier acceleration.
+
+Coach Dave's earlier Luke comparison flagged approximately 0.68s in the Bus Stop complex (SQ2), with early brake releases and delayed throttle commitment. I need to distinguish active rotation from excessive braking and validate the suggested mechanism with telemetry. Daytona's Bus Stop remains a useful parallel, not proof of a common cause.
+
+**Core takeaway:** I am targeting a vehicle state rather than a prescribed input. Throttle lift, brake brush and opportunistic kerb use are alternative ways to seek controlled rotation; the repeatable baseline matters more than forcing a particular trick.
+
+## 2026-12-14 — Watkins Glen: Reproducing Improvement Across Cars
+
+December 13 Ferrari practice: 50 recorded laps, PB 1:46.110, reported average 1:46.745; qualifying 3 laps, PB 1:46.123; race 21 laps, best 1:47.315. The race average displayed as 1:44.580 is anomalous and should not be used as race-pace evidence.
+
+Today I drove eight Ferrari laps (PB 1:45.961, displayed average 1:46.188), then immediately switched to the BMW to test whether the improvement was car-dependent. After twelve BMW laps I recorded 1:46.002 (average 1:46.919). Both are approximately 101.46% of Andrew's respective references, with BMW only 0.041s slower in absolute time. Compared with December 12, both gained roughly two tenths in S1 (Ferrari 0.215s; BMW 0.234s).
+
+The [assessment](performance/assessments/2026-12-14-watkins-glen.md) preserves sector splits, reference laps, mini-sector deltas and limitations. The Bus Stop remains the most prominent displayed Ferrari mini-sector opportunity. Today I carried more fuel than yesterday and the reference was substantially warmer; the blank current telemetry trace prevents a direct pedal-input comparison. The shorter sessions also limit claims about repeatability.
+
+**Core takeaway:** The gains appear transferable between front- and mid-engined GT3s, but this is an observational experiment, not a controlled causal test. I can continue to improve rapid directional transitions while retaining the sustained-load rotation techniques that have become more intuitive.
