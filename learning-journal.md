@@ -6322,3 +6322,73 @@ Today I drove eight Ferrari laps (PB 1:45.961, displayed average 1:46.188), then
 The [assessment](performance/assessments/2026-12-14-watkins-glen.md) preserves sector splits, reference laps, mini-sector deltas and limitations. The Bus Stop remains the most prominent displayed Ferrari mini-sector opportunity. Today I carried more fuel than yesterday and the reference was substantially warmer; the blank current telemetry trace prevents a direct pedal-input comparison. The shorter sessions also limit claims about repeatability.
 
 **Core takeaway:** The gains appear transferable between front- and mid-engined GT3s, but this is an observational experiment, not a controlled causal test. I can continue to improve rapid directional transitions while retaining the sustained-load rotation techniques that have become more intuitive.
+
+
+## 2026-12-15 — Recalibrating the Driver: Setup, Engine Layout and Load Transfer
+
+Today was driven by curiosity rather than a specific lap-time target. I started with the Garage 56 Camaro at Monza's Curva Grande layout, then tested the newly released Coach Dave aggressive qualifying setup for the Ferrari at Watkins Glen, and finally switched to the Porsche 911 GT3 R.
+
+| Car | Circuit | Recorded laps | PB | Reference | Relative pace |
+| --- | --- | ---: | ---: | --- | ---: |
+| Camaro ZL1 (Garage 56) | Monza Curva Grande | 18 | 1:38.221 | timabernethy 1:37.290 (TrackTitan P1) | 100.96% |
+| Ferrari 296 GT3 | Watkins Glen | 28 | 1:45.687 | Luke Whitehead 1:44.504 | 101.13% |
+| Porsche 911 GT3 R | Watkins Glen | 20 | 1:46.404 | Luke Whitehead 1:44.624 | 101.70% |
+
+66 recorded laps in total. The Camaro leaderboard contains only eight entries (P2), and the reference driver's esports credentials are not established. Its result must not be pooled with the GT3 esports comparisons. The displayed Camaro session average of 4:13.432 is not representative of clean-lap pace.
+
+### Ferrari: From Driver-Generated Rotation to Chassis-Assisted Rotation
+
+Yesterday I used the Coach Dave balanced qualifying setup, which originally had 140 Nm differential preload. I had personally reduced it to 70 Nm to make the car more compliant to my rotation demands. The new aggressive qualifying setup surprised me because it retains 140 Nm while feeling considerably easier to rotate. I fight the steering wheel much less.
+
+Key differences discussed from the balanced v0.9 (my modified copy) and aggressive v1 setup comparison:
+
+| Parameter | Modified Balanced | Aggressive |
+| --- | --- | --- |
+| Front ARB | P7 | P6 |
+| Rear ARB | P1 | P3 |
+| Front spring | P5 | P1 |
+| Front packers | 0 mm | 10 mm |
+| Rear toe | +0.188 degrees | -0.063 degrees |
+| Differential preload | 70 Nm | 140 Nm |
+| Front/rear ride height | 52/60 mm | 51/59 mm |
+| Rear slow bump | 6 | 11 |
+| Rear slow rebound | 11 | 9 |
+
+These are selected settings from the earlier setup comparison, not a new raw-file audit. My working interpretation is that softer front and stiffer rear roll stiffness, softer front springs and rear toe-out produce a more rotation-oriented chassis, while the higher preload may moderate its response. I cannot isolate individual effects or establish the setup author's intent. Tyre load sensitivity explains why transferring a smaller share of lateral load through the front axle generally improves its relative cornering capacity: the inside tyre retains load and the outside tyre is less overloaded. This is not necessarily a matter of a tyre lifting off the ground. The spring/packer combination also changes dynamic platform behaviour even with the same static rake.
+
+I noticed a more pronounced "boink boink" sensation entering corners. Greater suspension movement or earlier bump-stop engagement is plausible, but without suspension telemetry I cannot establish the source. I also realized my balanced-setup muscle memory was conservative: at T1 I could rotate comfortably without using the exit kerb or approaching track limits. That suggested unused performance, although unused track width alone does not prove underdriving.
+
+By lap 3 I had already recorded 1:46.141, just 0.180s from yesterday's PB. I then explored the limits and recalibrated my inputs over several stints, reaching 1:45.973 in stint 6 and 1:45.687 on lap 27 in stint 9. The session contains 28 recorded laps and a displayed average of 1:46.451. The screenshot does not establish why each interrupted stint ended.
+
+| Sector | Dec 14 Balanced | Dec 15 Aggressive | Gain |
+| --- | ---: | ---: | ---: |
+| S1 | 36.606 | 36.588 | 0.018 |
+| S2 | 28.736 | 28.528 | 0.208 |
+| S3 | 40.619 | 40.571 | 0.048 |
+| Total | 1:45.961 | 1:45.687 | 0.274 |
+
+S2 contributed 75.9% of the improvement, consistent with my subjective feeling that sustained rotation requires less effort. My latest Ferrari PB is P6/191 on Coach Dave (current-patch practice), 101.13% of Luke and 101.20% of Andrew McWilliam's previously recorded 1:44.435. I gained 0.454s from the early aggressive-setup lap. The Bus Stop remains an open question: S1 barely improved, but without today's mini-sector traces I cannot distinguish Bus Stop losses from gains elsewhere. This is an observational comparison, not an isolated setup A/B test.
+
+### Porsche: Traction Confidence in an Unfamiliar Car
+
+I had not driven the Porsche since October 24, 52 days earlier. The visible prior history contains 23 laps at Lusail on October 19 and 78 at Road Atlanta on October 24. There is no earlier Watkins Glen Porsche session in that displayed history. I returned to it for 20 recorded laps and reached 1:46.404, with a displayed average of 1:47.587 and Coach Dave P10/317.
+
+The Porsche feels remarkably rear-planted when exiting the winding corners. Once I have it pointed, I can commit very aggressively to throttle. This is consistent with rearward mass distribution and acceleration load transfer, though I have not measured rear slip or TC torque cuts. I still feel I am underdriving it and have not fully recalibrated my limits.
+
+| Car / latest captured PB | S1 | S2 | S3 |
+| --- | ---: | ---: | ---: |
+| Ferrari Aggressive (Dec 15) | 36.588 | 28.528 | 40.571 |
+| Porsche (Dec 15) | 36.905 | 28.646 | 40.853 |
+| BMW (Dec 14) | 36.568 | 28.763 | 40.671 |
+
+The Porsche was already very competitive in S2 (Coach Dave top 2.5%), despite its unfamiliarity. Its exit-traction confidence and the aggressive Ferrari's turning authority offer different routes to pace. My latest Watkins Glen PBs against Luke's corresponding car references are Ferrari 101.13%, BMW 101.21%, McLaren 101.52% and Porsche 101.70%. All are inside 102%, across front-, mid- and rear-engine layouts. These are different sessions and setup conditions, not a controlled car comparison.
+
+### Garage 56: Braking as a Balance Input Rather Than a Speed Input
+
+At Monza the Camaro feels like it needs an airport to stop. I joked in Discord that I needed to download the Garage 56 Brake Disc DLC. Yet a tiny brake touch while cornering can change the car's rotation dramatically, far more than I perceive in GT3s. Interestingly, I do not see pronounced nose dive.
+
+This helped me distinguish three phenomena: visible chassis pitch, longitudinal tyre-load transfer and yaw response. Load transfer exists even with a rigid suspension: in a simplified quasi-static model, longitudinal load transfer is mass times deceleration times CG height divided by wheelbase. Relative transfer depends on deceleration and the CG-height/wheelbase ratio, not mass alone. Geometry can resist pitch without eliminating load transfer. Front loading and rear unloading can change the yaw balance substantially even if the absolute front grip increase is modest; braking also consumes some tyre friction capacity. The Camaro's exact response could additionally reflect tyres, differential, brake distribution or aero. I have not measured these, so I cannot attribute the sensation to a particular mechanism.
+
+The brake brush I learned in the BMW is therefore not a fixed pedal command I should reproduce across cars. The amount of input required to create the desired rotation depends on the car. The Camaro makes that sensitivity particularly apparent.
+
+**Core takeaway:** I am learning to separate the desired vehicle state from the inputs used to reach it. A familiar car with a different setup, an unfamiliar rear-engine GT3 and a heavier non-ABS race car each require different input magnitudes. My task is to recalibrate to their response, not impose Ferrari muscle memory on all of them. Curiosity is becoming a method for testing and refining my mental model of vehicle dynamics. Next I want to compare brake traces, steering demand, throttle commitment, yaw and suspension travel under comparable conditions, rather than infer the mechanism from lap time or feel alone.
