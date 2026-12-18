@@ -6470,3 +6470,54 @@ The BMW plateau also taught me that the magnitude of improvement must be interpr
 ### Limitations
 
 These sessions were not controlled A/B experiments. Track conditions, fuel loads, accumulated practice, fatigue and setup characteristics may influence the results. The Ferrari reference lap and leaderboard snapshot are from December 15. The results support transferable driving skill, but do not establish the isolated performance contribution of the aggressive setups. Leaderboard standings are snapshots, and displayed session averages need not include every recorded lap.
+
+### Follow-up — SQ3/SQ4 telemetry and a possible rig-imposed braking ceiling
+
+After reviewing the four-car results, I compared my Coach Dave Delta traces against Luke Whitehead's car-specific references. I zoomed in on SQ3 (the Chute complex) and SQ4 (the Toe complex), which together cover essentially the sustained-cornering portion of S2, then zoomed out to compare the brake traces over each PB lap.
+
+| Car | SQ3 loss | SQ4 loss | Combined loss | Whole-lap PB gap to Luke | Combined / whole-lap gap |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Ferrari 296 | 0.10s | 0.12s | 0.22s | 1.183s | ~19% |
+| McLaren 720S | 0.15s | 0.14s | 0.29s | 1.079s | ~27% |
+| BMW M4 | 0.08s | 0.16s | 0.24s | 1.223s | ~20% |
+| Porsche 911 | 0.08s | 0.26s | 0.34s | 1.551s | ~22% |
+
+The SQ values use the bottom mini-sector tabs consistently. The coaching-panel headline sometimes differs by a few hundredths (e.g. Ferrari SQ3 +0.11s rather than +0.10s); these are approximate comparisons, not an independent reconstruction of the official S2 split. The Porsche close-up also shows partial timing readouts rather than full-lap PB labels, so its combined/whole-lap ratio is contextual, not an exact attribution.
+
+Despite different engine layouts and handling characteristics, the combined loss remains narrowly distributed: 0.22–0.34s. That reinforces my earlier observation that sustained cornering and rotation have become relative strengths across platforms at Watkins Glen. It does not mean there is no room for improvement there.
+
+Delta's coaching observations (interpretations to test, rather than measured yaw or tyre-slip evidence):
+
+- **Ferrari:** finish downshifting before turning into SQ3 and trail closer to its later apex; increase initial braking in SQ4 to help prepare rotation instead of carrying too much entry speed and waiting for throttle.
+- **McLaren:** reduce coasting in SQ3; retain some brake into the SQ4 apexes and finish rotation earlier before committing to throttle.
+- **BMW:** reduce coasting between SQ3 apexes; retain brake deeper into the first SQ4 apex and through the second turn-in.
+- **Porsche:** preserve throttle commitment between SQ3 apexes; SQ4 is the biggest remaining loss of the four cars, with premature brake release and delayed exit throttle highlighted by Delta.
+
+#### The new paradox: from overbraking to underbraking
+
+Looking at the complete brake traces across all four cars, I noticed a recurring pattern: Luke frequently reaches or approaches 100% brake input with a relatively sharp initial rise, whereas my trace commonly peaks lower (roughly 70–90% by visual inspection) and builds more gradually, often with a rounded or extended application. There are exceptions, so this is not a prescription to hit 100% at every corner. The SQ close-ups also show cases where carrying low brake pressure closer to the apex, rather than simply increasing the peak, may be the more relevant improvement.
+
+This is particularly ironic because my July 22 Silverstone entry records increasing the load-cell calibration from 45 to 55 kgf for 100% input to reduce accidental spikes and overbraking. By December 7 I had documented approximately 65 kgf for 100%, a demanding pedal and a slower initial brake buildup compared with reference drivers. The precise date of the 55-to-65 kgf increase is not recorded.
+
+Today I realized that pressing hard enough to reach 65 kgf is physically uncomfortable: my seat starts lifting or sliding. I might have subconsciously adapted my braking to avoid that movement. The recurrence across different cars suggests a shared driver or hardware constraint worth investigating rather than assuming each car independently requires more setup work.
+
+For a linear calibration (ignoring dead zones), the mapping illustrates the size of the change:
+
+| Foot force | 45 kgf full scale | 55 kgf full scale | 65 kgf full scale |
+| --- | ---: | ---: | ---: |
+| 45 kgf | 100% | 82% | 69% |
+| 50 kgf | 100% | 91% | 77% |
+| 55 kgf | 100% | 100% | 85% |
+
+These are illustrative pedal-input percentages, not measured foot forces from the laps. The 65 kgf load-cell calibration is also distinct from the in-game brake setting and actual pad force, wheel braking torque, ABS activity or vehicle deceleration.
+
+My working hypothesis is that the intervention which originally helped me avoid overbraking has overshot its useful operating range on my current rig. A moving seat may cause me to brace differently or limit my initial pedal force, reducing both peak input and rate of application. The screenshots establish the input pattern, and I have directly experienced the seat movement; they do not prove the physical mechanism or establish how much lap time it costs. Brake bias, ABS settings, tyre conditions, braking points and technique remain alternative explanations.
+
+#### Next experiment — isolate the driver/rig interface
+
+1. Check and secure the seat/pedal mounting. Do not intentionally reproduce seat lift or sliding under heavy braking.
+2. Test a comfortable, repeatable calibration, starting at 55 kgf (or lower if the rig still moves). Keep the car, setup, fuel, tyre and track conditions as comparable as possible; use the Ferrari first.
+3. Compare several clean laps per setting against the current baseline. Measure peak input, time/distance to reach a high brake input where appropriate, brake-release shape, coasting, minimum speed, throttle pickup, mini-sector times and variability. Record perceived physical effort and seat stability as separate observations.
+4. Check whether a lower full-scale force lets me brake more decisively without bringing back accidental spikes or sacrificing trail-brake modulation. Validate the result in the other cars and eventually over a race stint. Do not treat matching Luke's pedal percentages alone as the objective.
+
+**Core takeaway:** My current braking ceiling may be partly an interface problem rather than a lack of driving knowledge. The goal is not to brake harder everywhere, but to retain immediate access to the braking force the car needs, with a stable seat and enough modulation to control rotation. Having previously solved overbraking, I now need to establish whether the solution itself has contributed to underbraking.
