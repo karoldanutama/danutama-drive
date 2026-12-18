@@ -6392,3 +6392,81 @@ This helped me distinguish three phenomena: visible chassis pitch, longitudinal 
 The brake brush I learned in the BMW is therefore not a fixed pedal command I should reproduce across cars. The amount of input required to create the desired rotation depends on the car. The Camaro makes that sensitivity particularly apparent.
 
 **Core takeaway:** I am learning to separate the desired vehicle state from the inputs used to reach it. A familiar car with a different setup, an unfamiliar rear-engine GT3 and a heavier non-ABS race car each require different input magnitudes. My task is to recalibrate to their response, not impose Ferrari muscle memory on all of them. Curiosity is becoming a method for testing and refining my mental model of vehicle dynamics. Next I want to compare brake traces, steering demand, throttle commitment, yaw and suspension travel under comparable conditions, rather than infer the mechanism from lap time or feel alone.
+
+## 2026-12-18 — Cross-platform convergence and diminishing returns
+
+### Objective
+
+Following my December 15 Ferrari experiment, I tested the newly released Coach Dave aggressive qualifying setups for the BMW M4, Porsche 911 GT3 R and McLaren 720S at Watkins Glen.
+
+| Car | Previous PB | New PB | Gain | Recorded laps |
+| --- | ---: | ---: | ---: | ---: |
+| BMW M4 | 1:46.002 | 1:45.958 | 0.044s | 47 |
+| Porsche 911 | 1:46.404 | 1:46.175 | 0.229s | 31 |
+| McLaren 720S | 1:46.343 | 1:45.827 | 0.516s | 12 |
+
+Total: 90 laps; the dashboard displayed 2h 20m.
+
+### BMW — Plateau at an already competitive pace
+
+Despite 47 laps exploring the aggressive setup, I gained only 0.044s. Yet the resulting lap placed me P2/253 on Coach Dave Delta, behind Luke Whitehead, with an A+ rating. I may already have been extracting much of the performance accessible to me with the previous setup. My existing technique of using small brake applications to induce rotation may have compensated for some of the balanced setup's limitations. This remains a hypothesis, not a demonstrated setup effect.
+
+### McLaren — Rapid adaptation
+
+Within just 12 laps I improved my PB by 0.516s to 1:45.827, P3/163 on Coach Dave (A). The displayed session average of 1:46.207 was only 0.380s away from the PB. Relative to Luke's 1:44.748, I am at 101.03%, approximately 0.032s away from the 101% threshold. The McLaren is not my primary competition car.
+
+### Porsche — Continued exploration of rear-engine dynamics
+
+I improved by 0.229s to 1:46.175, P11/392 on Coach Dave (A-). S1 improved by 0.102s, S2 regressed by 0.041s and S3 improved by 0.168s (73.4% of the net gain). This is consistent with my subjective confidence exploiting the Porsche's planted rear and exit traction, although telemetry is needed to establish causality. I had not driven the Porsche between October 24 and December 15.
+
+### Cross-platform performance assessment
+
+Using Luke Whitehead's car-specific qualifying references and Ohne Speed's LMGT3 Hotlap/Q class benchmark of 1:44.370:
+
+| Car | PB | Luke reference | vs Luke | vs Ohne Q |
+| --- | ---: | ---: | ---: | ---: |
+| Ferrari | 1:45.687 | 1:44.504 | 101.13% | 101.26% |
+| McLaren | 1:45.827 | 1:44.748 | 101.03% | 101.40% |
+| BMW | 1:45.958 | 1:44.735 | 101.17% | 101.52% |
+| Porsche | 1:46.175 | 1:44.624 | 101.48% | 101.73% |
+
+Mean normalized performance against Luke is 101.20%, with population standard deviation approximately 0.17 percentage points. All four cars are within 101.5% of the same professional driver's car-specific references. The original 102% qualifying target is no longer my immediate ceiling at Watkins Glen.
+
+### Sustained cornering as a transferable skill
+
+| Car | Engine layout | S1 | S2 | S3 |
+| --- | --- | ---: | ---: | ---: |
+| Ferrari | MR | 36.588 | 28.528 | 40.571 |
+| McLaren | MR | 36.610 | 28.606 | 40.611 |
+| BMW | FR | 36.585 | 28.623 | 40.750 |
+| Porsche | RR | 36.803 | 28.687 | 40.685 |
+
+Only 0.159s separates all four cars in S2. This is particularly meaningful given my previous difficulties with sustained high-speed rotation at Silverstone, Spa and Barcelona. Previously, feeling the car continue to rotate while the steering wheel was nearly straight triggered an instinctive corrective response. I now actively seek controlled rotation where appropriate.
+
+The inputs required differ between cars:
+
+- Abrupt throttle lifts to initiate rotation.
+- Small brake applications when passive rotation is insufficient.
+- Decisive throttle application once the car is sufficiently pointed.
+- Exploiting inside kerbs when available, without making them a prerequisite.
+
+I am increasingly driving towards a desired vehicle state rather than reproducing a memorized sequence of inputs.
+
+### Leaderboard percentile is not a reliable absolute metric
+
+| Platform (BMW) | Entries | Standing | Relative pace |
+| --- | ---: | --- | ---: |
+| TrackTitan | 185 | Top 6% | 101.42% |
+| Coach Dave | 253 | P2, Top 1% | 101.17% |
+
+Neither leaderboard is necessarily wrong. They represent different populations and potentially different filtering criteria. This reinforces my preference for established esports drivers as performance references rather than leaderboard percentile alone. For Ohne Speed comparisons, qualifying PBs must be compared against Hotlap/Q, not race-pace classifications.
+
+### Reflection
+
+The most valuable outcome is not the individual PBs or leaderboard positions, but the increasingly narrow distribution of my performance across fundamentally different vehicle architectures. I am becoming less dependent on familiarity with a particular car.
+
+The BMW plateau also taught me that the magnitude of improvement must be interpreted relative to the starting point. A small gain at an already competitive pace does not necessarily indicate poor adaptation. My next challenge is to establish whether this level of performance transfers to other circuits and whether I can sustain it in endurance race conditions.
+
+### Limitations
+
+These sessions were not controlled A/B experiments. Track conditions, fuel loads, accumulated practice, fatigue and setup characteristics may influence the results. The Ferrari reference lap and leaderboard snapshot are from December 15. The results support transferable driving skill, but do not establish the isolated performance contribution of the aggressive setups. Leaderboard standings are snapshots, and displayed session averages need not include every recorded lap.
