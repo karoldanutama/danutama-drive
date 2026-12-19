@@ -6501,6 +6501,8 @@ This is particularly ironic because my July 22 Silverstone entry records increas
 
 Today I realized that pressing hard enough to reach 65 kgf is physically uncomfortable: my seat starts lifting or sliding. I might have subconsciously adapted my braking to avoid that movement. The recurrence across different cars suggests a shared driver or hardware constraint worth investigating rather than assuming each car independently requires more setup work.
 
+**Calibration correction (December 19):** I subsequently checked the actual controller setting: the December 18 baseline was 60%, not a verified 65 kgf. I changed it to 54%. The earlier kilogram-force figures reflect my historical recollection/estimates; the table below is illustrative, not a measured conversion from the controller percentage to foot force. See the December 19 follow-up for the measured lap results.
+
 For a linear calibration (ignoring dead zones), the mapping illustrates the size of the change:
 
 | Foot force | 45 kgf full scale | 55 kgf full scale | 65 kgf full scale |
@@ -6521,3 +6523,66 @@ My working hypothesis is that the intervention which originally helped me avoid 
 4. Check whether a lower full-scale force lets me brake more decisively without bringing back accidental spikes or sacrificing trail-brake modulation. Validate the result in the other cars and eventually over a race stint. Do not treat matching Luke's pedal percentages alone as the objective.
 
 **Core takeaway:** My current braking ceiling may be partly an interface problem rather than a lack of driving knowledge. The goal is not to brake harder everywhere, but to retain immediate access to the braking force the car needs, with a stable seat and enough modulation to control rotation. Having previously solved overbraking, I now need to establish whether the solution itself has contributed to underbraking.
+
+## 2026-12-19 — Restoring braking range: first calibration experiment
+
+### Cross-check outside GT3 — Garage 56 at Monza
+
+Before changing the calibration, I compared my Camaro ZL1 Garage 56 lap at Monza (approximately 1:37.9) against another driver running approximately 1:36.5, a gap of roughly 1.4s (101.45% of the reference). The reference driver's identity and esports credentials were not established, so this is a telemetry comparison rather than an esports benchmark. The lap times were reported to one decimal place.
+
+The five major applications in the full-lap brake overlay show the same recurring discrepancy seen at Watkins Glen: the reference (yellow) repeatedly approaches or reaches 100% input, whereas my red trace generally peaks below it and releases earlier from peak. In several zones my initial application is quite sharp; the main difference is peak magnitude and how long I sustain it. My earlier subjective impression that the Camaro needs an airport to stop may therefore reflect both the car and my own braking input.
+
+The non-ABS Camaro is a particularly useful cross-check: a strong initial application followed by release as the available longitudinal grip changes is important, but 100% input is not automatically the lockup threshold or the optimum. In GT3s I may have been partly compensating for insufficient initial braking by beginning earlier or sustaining lower input longer. The overlays alone do not establish ABS intervention, tyre lockup, stopping distance or the causal effect of peak input.
+
+The pattern now spans five cars, two circuits and different reference drivers, consistent with a common driver/rig constraint rather than a single car's setup. It remains an observational pattern.
+
+### Corrected calibration and McLaren test at Watkins Glen
+
+My actual previous controller calibration setting was **60%**, not a verified 65 kgf. I lowered it to **54%** (six percentage points, or a 10% relative reduction in the setting). The mapping between the controller percentage and actual foot force has not been independently measured. This corrects yesterday's assumed force ceiling without changing the historical July journal record.
+
+I returned to the McLaren 720S GT3 Evo at Watkins Glen. By lap 19 I recorded 1:45.875, and on lap 45 I improved to 1:45.695. The Delta screenshot shows Record P3.
+
+| Metric | Dec 18 (60%) | Dec 19 (54%) |
+| --- | ---: | ---: |
+| PB | 1:45.827 | 1:45.695 |
+| Luke Whitehead reference | 1:44.748 | 1:44.748 |
+| Gap to Luke | 1.079s | 0.947s |
+| Relative pace | 101.03% | 100.90% |
+| SQ3 loss (mini-sector tab) | 0.15s | 0.07s |
+| SQ4 loss (mini-sector tab) | 0.14s | 0.17s |
+| SQ3 + SQ4 | 0.29s | 0.24s |
+
+The PB improved by 0.132s and crossed the 101% threshold against the same car-specific Luke reference. This is the first experimental result consistent with the brake-calibration hypothesis; it is not a controlled demonstration of causality. I accumulated additional practice, and the new PB overlay showed 18°C air, 23°C track and 11.54 L of fuel at the selected point, compared with the reference's 20°C air, 42°C track and 9.84 L. The earlier PB was also shown at 18°C air and 23°C track; fuel, exact track state and other conditions have not been held constant or fully verified.
+
+### Improved peak access, but not repeatable peak control
+
+I compared the brake-only overlays of lap 19 (1:45.875) and lap 45 (1:45.695) with Luke's trace.
+
+- Lap 19: I reached and briefly sustained the top of the input scale in the first two major braking applications and reached it again around the fifth. The subsequent applications were mixed: some close to peak, others visibly lower.
+- Lap 45: peaks generally lie closer to Luke's than in yesterday's four-car overlays, with at least one reaching the top of the scale. Several other applications still fall short and start releasing sooner than Luke's high-input plateau.
+- The new traces retain a modulated release; the correction has not obviously brought back the old accidental spikes, but it has not eliminated the peak or duration discrepancy either.
+
+My subjective experience is that a physical barrier remains. On lap 19 I felt able to hit peak in the first two braking zones, then became less inclined to do so. I initially described this as laziness, but effort regulation, learned habits, physical discomfort and rig motion are all plausible. The later peak on the same lap cautions against interpreting the pattern as a simple monotonic decline in leg strength. Nor should I infer that every lower peak is an error.
+
+For endurance racing, I need to distinguish maximum possible force, comfortably repeatable force and the force actually required at a given point in a braking zone. The first being adequate does not guarantee the second.
+
+### Hardware hypothesis — modified SR-P Lite and possible degradation
+
+My pedal set is a MOZA SR-P Lite retrofitted with an industrial load cell in a 3D-printed casing. The sensor is approximately one year old. The rig is a foldable Playseat Challenge, which I have experienced lifting or sliding under high pedal effort.
+
+I now suspect mechanical or sensor degradation as an additional possibility, separate from calibration and driver adaptation. The printed casing, load-cell mounting, fasteners, pedal mechanism and wiring may introduce compliance, play, changing load paths or inconsistent readings. Sensor drift or hysteresis is also possible. Age alone does not establish failure, and I have not measured any of these effects.
+
+Before attributing the remaining deficit to hardware fatigue, I want to:
+
+1. Inspect the casing and mounting for cracks, deformation, looseness, flex and changes in pedal travel; check seat and pedal stability. Stop using a visibly damaged or unstable assembly rather than deliberately loading it harder.
+2. Check raw pedal readings for return to zero, repeatability under safe known loads, drift under constant load, and differences between loading and unloading at the same force. Instrumented known-force measurements are preferable to relying on subjective foot pressure.
+3. Compare 54% against a more comfortable setting (e.g. 50%, provided the rig is stable) using multiple clean laps and comparable conditions. Record peak, buildup, release and repeatability, not merely PBs. Retest the non-ABS Camaro without chasing 100% if that causes lockup.
+4. Evaluate a purpose-built load-cell pedal and a stable mounting system if the retrofit or rig is limiting repeatability. A higher rated maximum force alone is not the objective.
+
+### Reflection — constraint-based learning
+
+Increasing brake resistance originally felt like a way to eliminate overbraking. Looking back, it feels as if an invisible mentor imposed a constraint: I learned to extract performance through trail-brake modulation, rotation, momentum and throttle timing while having less comfortable access to maximum brake input. That is a personal interpretation of the learning process, not proof that the higher calibration caused the other skills to develop.
+
+Reaching roughly 101–101.5% across the four GT3s yesterday, and 100.90% in the McLaren today, on this modified pedal and foldable rig is encouraging. It also means the next step is not indiscriminately braking harder or buying equipment in the expectation of an automatic lap-time gain. It is to restore comfortable, reliable access to the full usable input range while preserving the modulation I have learned.
+
+**Core takeaway:** The lower calibration has provided preliminary evidence that my braking limitation is at least partly related to the driver/pedal interface. The traces confirm improved access but also show a remaining discrepancy. I need to separate calibration, residual muscle memory, physical effort, mechanical integrity and the actual tyre grip threshold before drawing a causal conclusion.
