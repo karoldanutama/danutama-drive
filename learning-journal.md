@@ -6637,6 +6637,19 @@ The first test was only 0.124s away from my previous Ferrari PB after three reco
 
 The new pedal did not require me to completely relearn braking before returning to near-PB pace. It is consistent with better execution of an already acquired skill, but does not establish that the old sensor was defective or quantify an isolated hardware benefit. Rig stability, pedal force mapping, practice, car specification and session conditions remain confounders. I want to retain the discipline I learned while restoring comfortable, repeatable access to the input range.
 
+
+#### Follow-up — rediscovering braking-induced oversteer at the Heel (December 21)
+
+During the evening Ferrari 296 and Corvette Z06 GT3.R tests, I rediscovered a phenomenon I had not experienced with the modified SR-P Lite: losing the rear under braking rather than under throttle. This happened multiple times at the Heel. Power-on oversteer has always been relatively easy for me to provoke; braking-induced rotation requires a more delicate combination of front lateral authority, reduced rear grip margin and lateral load transfer while the car is turning.
+
+My subjective impression is that the factory SR-P makes sub-20% brake applications easier to control. My current SR-P sensor blend is configured at **10% positional sensor and 90% load-cell (force/pressure) sensor**. The position contribution, together with the stiffer spring and elastomer, may provide a more useful physical reference for small brake inputs and releases. These percentages are sensor weighting settings, not a separate 0–10% travel-only input region or a measured force mapping. I have not isolated the effect of the blend from the mechanical changes.
+
+During trail braking, longitudinal load transfer can reduce the rear axle's available grip while steering introduces lateral demand. A small residual brake input can help establish the balance I want for entry rotation, but excessive combined braking and cornering demand can saturate either axle. A rear slide is not proof of maximum front grip, and I have not measured tyre slip, axle loads, yaw rate or ABS intervention to determine the exact cause of these spins. The repeated occurrence in both the 296 and Corvette is an observation worth following up, not evidence that spins themselves represent an improvement.
+
+This broadens my hardware investigation: I was initially concerned about accessing the upper end of the brake range, but the lower end may be equally important for my technique. I want to compare 0–20% application and release repeatability, entry yaw, steering, minimum speed and stability at the Heel in comparable conditions, and assess the sensor blend independently where possible. The objective is to command and arrest rotation predictably, not to deliberately induce spins or sacrifice race consistency.
+
+**Refined takeaway:** A better pedal is not merely one that allows me to reach peak braking more decisively. It should also let me control the last few percent of brake input precisely enough to manage the transition from deceleration to rotation.
+
 ### ELMS LMP2 — surprisingly approachable (December 20)
 
 In my first 11 recorded laps (17 minutes) I reached 1:33.924 in the Oreca 07 ELMS using the Coach Dave balanced qualifying setup. I recall only one accidental lockup at the Chute due to excessive brake application. I was surprised that hitting the Chute kerbs did not spin me and that aggressive uphill throttle at the Toe did not destabilize the rear in the same way as the 499P.
