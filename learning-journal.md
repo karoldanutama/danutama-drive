@@ -6586,3 +6586,136 @@ Increasing brake resistance originally felt like a way to eliminate overbraking.
 Reaching roughly 101–101.5% across the four GT3s yesterday, and 100.90% in the McLaren today, on this modified pedal and foldable rig is encouraging. It also means the next step is not indiscriminately braking harder or buying equipment in the expectation of an automatic lap-time gain. It is to restore comfortable, reliable access to the full usable input range while preserving the modulation I have learned.
 
 **Core takeaway:** The lower calibration has provided preliminary evidence that my braking limitation is at least partly related to the driver/pedal interface. The traces confirm improved access but also show a remaining discrepancy. I need to separate calibration, residual muscle memory, physical effort, mechanical integrity and the actual tyre grip threshold before drawing a causal conclusion.
+
+## 2026-12-21 — Just because I can, doesn't mean I should
+
+### Objective: close the braking investigation and explore prototypes (December 19–21)
+
+Having reached competitive pace across all four GT3 architectures at Watkins Glen, I wanted to understand whether my skills transferred to non-ABS prototypes, whether my pedal hardware was still constraining me, and whether single-lap competence in another class would translate into race readiness.
+
+### Calibration is only part of the problem
+
+Following the December 19 McLaren test, I moved the modified SR-P Lite calibration from 54% to 56% because I felt ABS was intervening too easily at 54%. I subsequently settled at 55% for the initial ELMS LMP2 experiment on December 20.
+
+| Controller setting (modified SR-P Lite) | Observation |
+| --- | --- |
+| 60% | Recurring underbraking and rounded peaks |
+| 54% | Improved access to peak input, but ABS felt too easy to trigger |
+| 56% | Better subjective GT3 control; tested the 296 and 499P |
+| 55% | Further refinement; initial ELMS LMP2 experiment |
+
+These percentages refer to the old pedal's controller calibration, not measured kgf or the new pedal's settings.
+
+At the same 56% setting, the Ferrari 296 GT3 brake trace repeatedly reached or approached 100%, while the 499P trace generally peaked substantially below the reference. This is an important counterexample to a universal hardware saturation problem. My foot was capable of commanding full-scale input in the GT3; in the non-ABS prototype I was more conservative. The psychological safety net of ABS, uncertainty about the lockup threshold and car-specific muscle memory may have contributed alongside physical effort and pedal mechanics. I also suspect my tendency to move brake bias rearward may have partly compensated for rotation I was not getting through braking; this remains untested.
+
+### Ferrari 499P — transferable pace, different technique (December 19)
+
+| Session | Recorded laps | Best lap |
+| --- | ---: | ---: |
+| Dec 9–11, prior practice | 205 across five sessions | 1:33.813 |
+| Dec 19, practice | 61 in timed session | 1:33.629 |
+| Dec 19, qualifying | 4 | 1:33.258 |
+
+The practice gain was 0.184s, and the qualifying PB was 0.555s faster than my prior practice PB. The qualifying/practice comparison is not controlled. TrackTitan showed top 12% of 78 entries, 1.96% off the fastest Ferrari 499P lap (dry, hard tyres). This is a car-specific leaderboard result, not an assertion about the entire Hypercar class.
+
+At the Toe, I found that I could hold intermediate throttle (roughly 30–60%) while retaining front bite, then transition to full power as steering opened. The 499P throttle trace resembled a staircase, in contrast to my more binary GT3 approach. In the 296 I tried early throttle at the same complex, felt the front lose bite and had to lift again. Stomping the throttle in the 499P was more likely to unsettle the rear, and my attempt to use the inside kerb at the Chute as I do in GT3 was particularly unpleasant.
+
+At the approximately 130–150 km/h speeds I was observing, the 499P's front power deployment threshold was not met, so I should not simply attribute the maintenance-throttle behaviour to powered front wheels. Torque mapping, differential, TC, tyre loads, aerodynamics and suspension platform may all contribute. I did not measure axle torque, slip or yaw.
+
+### Graduating from the modified SR-P Lite (December 20)
+
+I already owned a factory MOZA SR-P load-cell pedal but had avoided using it because the original spring arrangement felt too soft and the travel too long. I fitted the MOZA stiffer spring and elastomer accessory kit and moved from the modified SR-P Lite (industrial load cell in a 3D-printed housing) to the factory pedal assembly.
+
+| Ferrari 296 at Watkins Glen | Best lap | Recorded laps |
+| --- | ---: | ---: |
+| Dec 18, previous WEC GT3 PB | 1:45.687 | — |
+| Dec 19, old pedal, 56% | 1:45.719 | 21 |
+| Dec 20, first SR-P test | 1:45.811 | 3 |
+| Dec 21, SR-P, ELMS 296 | 1:45.563 | 19 (plus preceding 2-lap session) |
+
+The first test was only 0.124s away from my previous Ferrari PB after three recorded laps. The brake overlay shows sharper initial applications and several accessible full-scale peaks, with distinct application and release phases. Some releases remain irregular, but the overall trace subjectively looks healthier. The following evening I recorded 1:45.563 in the ELMS-labelled 296; this is 0.248s faster than the initial SR-P test, not a controlled same-spec PB comparison. I also drove the Corvette Z06 GT3.R to 1:46.244 in ten recorded laps.
+
+The new pedal did not require me to completely relearn braking before returning to near-PB pace. It is consistent with better execution of an already acquired skill, but does not establish that the old sensor was defective or quantify an isolated hardware benefit. Rig stability, pedal force mapping, practice, car specification and session conditions remain confounders. I want to retain the discipline I learned while restoring comfortable, repeatable access to the input range.
+
+### ELMS LMP2 — surprisingly approachable (December 20)
+
+In my first 11 recorded laps (17 minutes) I reached 1:33.924 in the Oreca 07 ELMS using the Coach Dave balanced qualifying setup. I recall only one accidental lockup at the Chute due to excessive brake application. I was surprised that hitting the Chute kerbs did not spin me and that aggressive uphill throttle at the Toe did not destabilize the rear in the same way as the 499P.
+
+The evening session after the pedal change improved the result considerably:
+
+| Metric | Initial session | Later session |
+| --- | ---: | ---: |
+| Recorded laps | 11 | 101 |
+| Drive time | 17m | 2h 19m |
+| PB | 1:33.924 | 1:32.886 |
+| Optimal lap | 1:33.924 | 1:32.683 |
+| Displayed average lap | 1:35.232 | 1:33.935 |
+| Gap to Dawid Mroczek (1:31.127) | 2.797s (3.07%) | 1.759s (1.93%) |
+| Gap to Luke Whitehead (1:32.700) | 1.224s (1.32%) | 0.186s (0.20%) |
+| TrackTitan standing | P66/183, top 37% | P29/183, top 16% |
+
+The lap improved by 1.038s. The displayed optimal lap was 0.017s quicker than Luke's captured Delta practice reference; an optimal lap is not an actually completed lap, and the references were not necessarily recorded under equal conditions. Delta's completion panel also displayed top 10% of 280 entries, a different population from TrackTitan. Additional seat time is a major confounder in assigning the improvement to the new pedal.
+
+Subjectively, the Oreca was much more forgiving than the 499P at the Chute and Toe, and its braking response was easier to calibrate intuitively. I could carry my existing GT3 entry-rotation and decisive exit-throttle habits further without having to reinvent them. This is a comparison of my experience in these cars and setups, not evidence that all LMP2s are objectively easier than every Hypercar.
+
+The ELMS Oreca's fastest captured TrackTitan lap (1:31.127) was even quicker than the approximately 1:31.465 inferred from my 499P leaderboard deficit. A nominally lower class can be comparably fast; the ELMS specification is not the restricted WEC LMP2 specification. This comparison is between individual car leaderboards, not a claim about the fastest lap of every Hypercar or identical conditions.
+
+### WEC LMP2 — temperature and the limits of telemetry coaching (December 21)
+
+| Practice session | Recorded laps | Best lap |
+| --- | ---: | ---: |
+| Morning 1 | 22 | 1:35.966 |
+| Morning 2 | 6 | 1:36.137 |
+| Later 1 | 3 | 1:35.872 |
+| Later 2 | 3 | 1:35.738 |
+
+After 34 recorded laps, my TrackTitan PB was P32/197 (top 17%, dry, medium tyres), 1.378s or 1.46% behind the leader (1:34.360) and 1.371s or 1.45% behind Dawid Mroczek (1:34.367).
+
+I had initially estimated morning track temperatures at 28–30°C and later ones at 40–45°C, but the actual Delta captures for two selected laps showed 23°C and 48°C. Delta flagged my 23°C lap as not like for like against Kovacs Barni's 1:35.313 at 40°C (17°C difference). Air temperature and fuel also differed: 18°C air and 7.51 L at the selected point versus 28°C and 5.93 L in the reference.
+
+The LMP2 mini-sector numbering differs from the earlier GT3 analysis: SQ2 is the Esses, SQ3 the Bus Stop, SQ4 the Chute and SQ5 the Toe. I must not equate GT3 SQ3–SQ4 with LMP2 SQ3–SQ4.
+
+| Toe (SQ5), same Kovacs Barni reference | Cold lap (23°C) | Hot lap (48°C) |
+| --- | ---: | ---: |
+| Lap time | 1:35.966 | 1:35.872 |
+| Peak brake input (visual estimate) | ~75% | ~65% |
+| Release character | Higher sustained input, abrupt release and small reapplication | More progressive taper |
+| Apex loss (coaching panel) | +0.24s | +0.17s |
+| Exit loss (coaching panel) | +0.03s | +0.05s |
+| Total SQ5 deficit (coaching panel) | +0.25s | +0.20s |
+| Approximate apex speed deficit reported by Delta | 8 km/h | 8 km/h |
+
+The coaching panel and bottom mini-sector tabs differ slightly in reported deficits; I use the coaching panel consistently here. In the colder lap I felt the front losing bite through FFB, so I braked more and delayed steering commitment. I also felt rear traction was insufficient at the Toe. Although I subjectively felt delayed throttle, the overlay actually shows broadly similar pickup and slightly earlier full throttle in distance; most of the loss accrues before acceleration. The warmer lap has a more progressive release while the steering-angle and minimum-speed discrepancy persists.
+
+Delta suggested copying the reference racing line. The line may be part of the issue, but it may also be a consequence of my response to available grip. Temperature plausibly influenced my inputs, particularly during short stints, but the two laps do not isolate its effect: 48°C is eight degrees hotter than the reference and the tyre state, fuel and learning effect are not controlled. Neither the trace nor FFB alone establishes the tyre's friction limit. A matched-temperature comparison at approximately 40°C, including tyre temperature, pressure, line, braking, speed and TC activity, is a better next step.
+
+### Cross-class benchmark snapshot
+
+| Car | PB | TrackTitan leader deficit |
+| --- | ---: | ---: |
+| BMW M4 GT3 | 1:45.958 | 1.42% |
+| Oreca 07 WEC | 1:35.738 | 1.46% |
+| Oreca 07 ELMS | 1:32.886 | 1.93% |
+| Ferrari 499P | 1:33.258 | 1.96% |
+
+All four combinations are inside 102% of their respective captured leaderboards. These are different car-specific populations, tyre compounds and session/version filters, not a controlled comparison, and the 499P leader is not identified. This complements rather than replaces my usual car-specific professional qualifying references.
+
+### Just because I can, doesn't mean I should
+
+I attempted to race the WEC LMP2 against AI in the afternoon. Despite the respectable solo PB, I restarted approximately four or five times and finished none of them. The failures were a mixture of spinning, overshooting braking zones and traffic fiascos.
+
+The five visible TrackTitan race-attempt sessions show 1, 7, 3, 21 and 4 recorded laps; the best displayed lap was 1:37.434, 1.696s slower than my solo PB. This is not a controlled race/qualifying pace comparison (fuel, traffic and tyre conditions differ). The significant result is not the absolute deficit but the failure to complete a race. My ability to extract a single lap is ahead of my ability to do so while managing traffic and unexpected situations.
+
+In GT3 I have already developed an endurance racing repertoire: fuel saving, tyre conservation, blue-flag management, strategic awareness and managing my own risk relative to competitors. In the prototypes I still spend considerable conscious effort on the basic task of controlling the car. That reduces the attention available for racecraft. The LMP2 may be easier for me than the Hypercar in solo practice, but that does not make me race-ready.
+
+### Reflection — competitive discipline versus training discipline
+
+The prototype experiments demonstrated that my driving skills transfer beyond GT3. I achieved the 102% target against the captured leaderboards in both LMP2 specifications and the Ferrari 499P. Yet competitive single-lap pace does not automatically translate into competitive race performance.
+
+Returning to the Ferrari 296 felt like returning to a familiar language in which I no longer need to consciously construct every sentence.
+
+I am choosing to remain a GT3 driver, not because I am incapable of driving prototypes, but because GT3 is where my driving technique, racecraft and endurance skills currently come together most effectively. Prototypes can remain valuable educational tools: their demands on threshold braking, throttle finesse and vehicle balance expose weaknesses that GT3 may allow me to compensate for. I do not need to race them competitively to benefit from those lessons.
+
+The pedal upgrade represents a similar transition. I have not outgrown the need to learn; I may simply have outgrown a hardware constraint that once helped me learn.
+
+**Core takeaway:** Breadth of competence does not require breadth of specialization. Just because I can drive a car competitively does not mean I should race it competitively.
