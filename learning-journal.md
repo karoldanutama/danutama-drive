@@ -6892,4 +6892,20 @@ Using Ohne Speed's supplied Monza LMP3 row (patch 1.4+), the Hotlap/Q reference 
 
 The Ginetta is inside my 102% target against both Ohne benchmarks and Marin's car-specific reference at a second circuit, using a fixed setup. The Duqueine remains slightly outside the target after five recorded laps. Ohne's references are class-wide, not Ginetta-specific; the Monza row is from an earlier patch range than the Watkins Glen row. The leaderboard and Ohne comparisons do not establish fixed-setup parity, equal fuel or tyre state, or identical weather.
 
+
+#### Cockpit ergonomics — another variable in the Monza comparison
+
+The cockpit views revealed an important difference that I had not accounted for in the lap-time comparison. The Ginetta is left-hand drive, with an A-pillar that obstructs my sightline to a lesser extent. The Duqueine is right-hand drive, and its large right-side A-pillar occupies a noticeable part of my forward-right view in the supplied cockpit capture. I found this particularly intrusive on my current single 34-inch ultrawide display.
+
+| Cockpit observation | Ginetta | Duqueine |
+| --- | --- | --- |
+| Driving position | Left-hand drive | Right-hand drive |
+| A-pillar as perceived from my current view | Less intrusive | Large obstruction on the right |
+| Visual reference familiarity | Closer to my accustomed GT3 viewpoint | Requires recalibration |
+| FOV and virtual seat position | Not yet optimized | Not yet optimized |
+
+Monza's right-hand corner entries and apexes make the forward-right sightline relevant. An obscured or unfamiliar visual reference could plausibly affect my turn-in timing and confidence, but I have not established that this caused any specific time loss. The two cockpit screenshots are not a matched camera-position or field-of-view comparison; apparent pillar size depends on seating position and perspective as well as cockpit geometry. The Duqueine's five-lap session is also too short to establish a settled pace.
+
+Before drawing a conclusion about the Duqueine's handling or suitability, I want to establish a physically appropriate FOV for my display and viewing distance, optimize the virtual seat position for each car, and retest under comparable conditions. I should not assume that simply widening FOV will solve the obstruction. Cockpit visibility and the mental effort needed to acquire braking, apex and traffic references are legitimate considerations for endurance car selection, separate from theoretical lap-time potential.
+
 **Follow-up takeaway:** LMP3 has demonstrated more than single-lap skill transfer. I found the Ginetta sufficiently forgiving in an AI race environment to practise fuel conservation instead of pushing continuously, and the fixed-setup Monza result shows that the competitive solo pace is not confined to Watkins Glen. I still need sustained clean race stints and more evidence before treating LMP3 as a competitive secondary discipline.
