@@ -6840,3 +6840,56 @@ With the new pedal, I am rediscovering braking-induced oversteer, reconsidering 
 This interpretation is consistent with my recent experience but does not prove that the hardware limitations caused those earlier skills to develop. I still need repeatable measurements and clean race stints, not simply faster PBs or more easily provoked rotation.
 
 **Core takeaway:** The next stage of my development is to preserve the skills acquired under hardware constraints while learning to exploit the full control range that is now available to me. GT3 remains my competitive discipline; prototypes remain valuable training tools.
+
+### Evening follow-up — LMP3 race survivability and transfer to Monza (December 23)
+
+#### Watkins Glen: from hotlapping to endurance driving
+
+After the morning LMP3 hotlaps, I tried racing the Ginetta against AI. My subjective conclusion is that LMP3 is far more survivable and forgiving than the LMP2 and Hypercar combinations I have tried. This was a qualitative improvement in my ability to manage the car in a race environment compared with the unsuccessful WEC LMP2 race attempts on December 21.
+
+| Ginetta session | Recorded laps | Best lap |
+| --- | ---: | ---: |
+| Solo practice (aggressive setup) | 19 | 1:39.565 |
+| AI race session, 16:14 | 21 | 1:41.097 |
+| AI race session, 16:54 | 15 | 1:41.401 |
+
+The best race-session lap was 1.532s slower than my solo PB. Crucially, I was deliberately lifting and coasting in the race, not pushing for maximum pace. I could devote attention to fuel conservation and risk management rather than concentrating exclusively on keeping the car under control.
+
+Using Ohne Speed's supplied Watkins Glen LMP3 benchmarks (patch 1.5+):
+
+| Comparison | My lap | Appropriate reference | Gap | Relative pace |
+| --- | ---: | ---: | ---: | ---: |
+| Solo hotlap | 1:39.565 | Hotlap/Q: 1:38.350 | 1.215s | 101.24% |
+| AI race session 1 | 1:41.097 | Race pace: 1:38.840 | 2.257s | 102.28% |
+| AI race session 2 | 1:41.401 | Race pace: 1:38.840 | 2.561s | 102.59% |
+
+The two best race-session laps fall between the 102% and 103% bands, labelled Good in Ohne's race-pace table. This compares best recorded race laps with a race-pace benchmark; it is not a measurement of average stint pace or consistency. I did not record fuel saved, stint averages, finishing positions or race completion status, so I cannot quantify conservation effectiveness or claim proven race readiness.
+
+The more important finding is the apparent reduction in mental workload. Unlike the WEC LMP2 attempts, I felt sufficiently comfortable in the Ginetta to manage an endurance-style pace and employ lift-and-coast. This is consistent with the transfer of my GT3 racecraft into LMP3. It makes LMP3 an encouraging secondary racing option, without changing my decision to specialize competitively in GT3.
+
+#### Monza — fixed-setup cross-check
+
+To see whether the LMP3 pace transferred beyond Watkins Glen, I tried Monza with fixed setups, first in the Ginetta and then the Duqueine D09. I did not use the aggressive Watkins Glen setup for this test.
+
+| Metric | Ginetta G61-LT-P325 EVO | Duqueine D09 LMP3 |
+| --- | ---: | ---: |
+| Setup | Fixed | Fixed |
+| Recorded laps | 17 | 5 |
+| PB | 1:44.564 | 1:45.091 |
+| Marin Bessiere reference | 1:42.892 | 1:42.751 |
+| Gap to Marin | 1.672s | 2.340s |
+| Relative pace vs Marin | 101.63% | 102.28% |
+| TrackTitan standing | P18/759 (top 3%) | P90/314 (top 29%) |
+
+The Ginetta's Monza leaderboard has a substantially larger population than its Watkins Glen board (759 versus 12 entries in the respective snapshots). The top-3% result is therefore a useful additional data point, although percentile remains dependent on the population and filters. My Ginetta time was 0.527s quicker than my Duqueine time, even though Marin's Duqueine reference was 0.141s quicker than his Ginetta reference. The shorter Duqueine session and differing car characteristics, conditions and unknown reference setups prevent a controlled comparison of car performance or personal fit.
+
+Using Ohne Speed's supplied Monza LMP3 row (patch 1.4+), the Hotlap/Q reference is 1:42.810 and the fastest listed lap is 1:42.700 in the Duqueine D09 (v1.43):
+
+| Reference | Ginetta gap | Ginetta relative pace | Duqueine gap | Duqueine relative pace |
+| --- | ---: | ---: | ---: | ---: |
+| Ohne — Hotlap/Q (1:42.810) | 1.754s | 101.71% | 2.281s | 102.22% |
+| Ohne — fastest listed LMP3 (1:42.700) | 1.864s | 101.81% | 2.391s | 102.33% |
+
+The Ginetta is inside my 102% target against both Ohne benchmarks and Marin's car-specific reference at a second circuit, using a fixed setup. The Duqueine remains slightly outside the target after five recorded laps. Ohne's references are class-wide, not Ginetta-specific; the Monza row is from an earlier patch range than the Watkins Glen row. The leaderboard and Ohne comparisons do not establish fixed-setup parity, equal fuel or tyre state, or identical weather.
+
+**Follow-up takeaway:** LMP3 has demonstrated more than single-lap skill transfer. I found the Ginetta sufficiently forgiving in an AI race environment to practise fuel conservation instead of pushing continuously, and the fixed-setup Monza result shows that the competitive solo pace is not confined to Watkins Glen. I still need sustained clean race stints and more evidence before treating LMP3 as a competitive secondary discipline.
