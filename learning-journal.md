@@ -6732,3 +6732,106 @@ I am choosing to remain a GT3 driver, not because I am incapable of driving prot
 The pedal upgrade represents a similar transition. I have not outgrown the need to learn; I may simply have outgrown a hardware constraint that once helped me learn.
 
 **Core takeaway:** Breadth of competence does not require breadth of specialization. Just because I can drive a car competitively does not mean I should race it competitively.
+
+## 2026-12-23 — From hardware limitations to tyre limitations
+
+### Follow-up to the SR-P upgrade — phantom braking and the missing lower range (December 21)
+
+After changing to the factory SR-P with the stiffer spring and elastomer, I realized that I had apparently been experiencing what I call "phantom braking" with the modified SR-P Lite: I could feel myself pressing the pedal, but no brake input seemed to register. When input did register, I often found myself jumping straight to approximately 20%, rather than being able to sustain very low values. This is a retrospective observation, not an instrumented measurement of the old pedal's signal.
+
+My new SR-P is configured with a 10% positional sensor / 90% load-cell sensor blend. I can now access the sub-20% range much more intuitively, in addition to the improved peak-braking accessibility documented in the December 21 entry. The position contribution and spring/elastomer arrangement may both help, but I have not isolated their effects.
+
+| Input range | Previous subjective difficulty | New learning objective |
+| --- | --- | --- |
+| 0–20% | Perceived pressure without input; apparent jump to ~20% | Sustain and release small trail-brake commands predictably |
+| 20–80% | Modulation within the accessible range | Co-ordinate release with steering and grip |
+| 80–100% | High effort, rounded or incomplete peaks | Access the required peak without exceeding the tyre limit |
+
+The old behaviour is consistent with an effective dead zone or a nonlinear initial response. I do not yet know whether this was caused by the calibration, mechanical compliance or play, sensor or amplifier behaviour, software mapping, or the way I applied force. The old pedal's signal response has not been measured against known inputs; I cannot conclude that it was defective.
+
+### Rethinking brake bias and entry rotation
+
+The most revealing consequence has been the return of braking-induced oversteer. In the 296 and Corvette I experienced it repeatedly at the Heel, and in GT3 I even spun under braking at the positively cambered T1. I also rediscovered the same phenomenon in LMP2, especially at the Toe and T9, where residual brake input combined with rapid steering application made the onset particularly apparent. These incidents are observations of the newly accessible behaviour, not a technique to deliberately repeat in racing.
+
+When I retained **51% brake bias** in my recent GT3 driving, I no longer felt the usual need to move the bias rearward, even at the Heel and T9, where I had often fought understeer. Instead, I sometimes experienced excessive rotation. This is a particularly interesting contrast with my earlier setup preferences.
+
+| Aspect | Modified SR-P Lite | Factory SR-P |
+| --- | --- | --- |
+| Small residual brake input | Perceived but sometimes seemingly unregistered | Easier to access and sustain |
+| Entry rotation | Often insufficient; compensated through other inputs or setup | Occasionally excessive |
+| Rearward brake bias preference | Often used to seek rotation | Not felt necessary in the recent 51% test |
+
+The working hypothesis is that some of my rearward bias adjustments compensated for insufficient effective trail braking. If I thought I was maintaining a small brake input while the simulator actually received zero, my intended entry balance and the car's response could diverge. A more rearward bias could still change rotation during the part of the braking event that was registered, masking some of the underlying difficulty. This does not prove that my historical setups were wrong; bias is also a legitimate adjustment for vehicle balance, tyre state and driving style.
+
+Longitudinal load transfer during deceleration, lateral demand and the distribution of combined braking/cornering grip can reduce the rear axle's reserve. However, a spin—even at a positively cambered corner—does not establish that the rear axle was heavily unloaded or that front grip was at its absolute peak. I have not measured axle loads, slip or yaw in these incidents.
+
+I also noticed a difference between classes: GT3 is relatively forgiving when I miss the trail-braking phase, and I can often recover the desired rotation through another input. In LMP2 it feels much more consequential: miss the entry balance and the car just does not want to turn. This is my experience in the tested cars and setups, not a universal rule about either class. The prototype experiments may have exposed a weakness that my GT3 compensatory techniques had made less obvious.
+
+For now, I want to retain a stable baseline bias where appropriate and learn to control the restored low-input range rather than immediately change every setup. I can compare old and new pedals in their calibration software with slow application/release and repeated attempts to hold 2%, 5%, 10%, 15% and 20% output, while checking for return to zero and repeatability. Any force-response test should use safe, stable mounting and known loads rather than deliberately stressing the rig. Changing the sensor blend on the new pedal with its mechanics held constant would help separate electronic mapping from pedal feel.
+
+### Returning to GT3 — muscle memory is not as fragile as I feared
+
+I returned to GT3 on the evening of December 21 because I was worried that spending time in prototypes would erode my GT3 muscle memory. Instead, I recorded 1:45.563 in the ELMS-labelled 296 and 1:46.244 in the Corvette, as documented in the previous entry. The Ferrari result is not a controlled same-spec comparison with my previous WEC PB, but it shows that I could return to competitive pace without a substantial readaptation period.
+
+This reinforces the December 18 observation that I am increasingly driving towards a desired vehicle state rather than reproducing a memorized sequence of pedal and steering commands. I can retain a GT3 mental model while developing additional prototype-specific models. This does not change my previous decision to specialize competitively in GT3.
+
+### LMP3 — completing the modern class exploration (December 23)
+
+I tried the Ligier JS P325 at Watkins Glen in the morning, then the Ginetta G61-LT-P325 EVO with the aggressive setup.
+
+| Metric | Ligier JS P325 | Ginetta G61-LT-P325 EVO |
+| --- | ---: | ---: |
+| Recorded laps | 13 | 19 |
+| PB | 1:40.374 | 1:39.565 |
+| Marin Bessiere reference | 1:38.819 | 1:38.538 |
+| Gap to Marin | 1.555s | 1.027s |
+| Relative pace vs Marin | 101.57% | 101.04% |
+| Relative pace vs Ohne Hotlap/Q | 102.06% | 101.24% |
+| TrackTitan standing | P2/7 (top 29%) | P2/12 (top 17%) |
+
+The absolute lap improved by 0.809s across cars. Marin's reference also improved by 0.281s between these cars, while my deficit to his car-specific lap narrowed by 0.528s. The session order, different cars and setup, accumulated learning and track conditions prevent a causal attribution to the Ginetta or aggressive setup alone. The 32 recorded laps across both cars demonstrate rapid adaptation, but the small TrackTitan populations make percentile rankings less informative than the normalized reference gaps. Both boards were dry/medium tyre snapshots.
+
+#### Ginetta professional and Ohne Speed benchmarks
+
+Using my 1:39.565 PB and Ohne Speed's supplied Watkins Glen LMP3 row (patch 1.5+):
+
+| Reference | Lap time | Gap | Relative pace |
+| --- | ---: | ---: | ---: |
+| Ohne — fastest listed LMP3 (Duqueine D09, v1.5) | 1:38.030 | 1.535s | 101.57% |
+| Ohne — LMP3 Hotlap/Q | 1:38.350 | 1.215s | 101.24% |
+| Luke Whitehead — Ginetta (Coach Dave Delta) | 1:38.341 | 1.224s | 101.24% |
+| Marin Bessiere — Ginetta (TrackTitan) | 1:38.538 | 1.027s | 101.04% |
+| My Ginetta PB | 1:39.565 | — | — |
+
+I was P2 on the displayed Delta leaderboard, behind Luke. All four references place the Ginetta inside my 102% target. Ohne's table does not supply an individual Ginetta lap at Watkins Glen; his Hotlap/Q and fastest listed car are class-wide comparisons, not Ginetta-specific references. I use the Hotlap/Q column rather than the separate race-pace bands for the single-lap goal. In the Ligier I was only 0.057s short of 102% against the same Hotlap/Q benchmark (1:40.317), despite already being inside 102% of Marin's Ligier reference. Exact session conditions and setup parity with the references are not established.
+
+### From underbraking to threshold braking
+
+In the Ginetta I was locking the wheels too often at a 91% in-car brake-pressure setting. Reducing this to **89%** (two percentage points) restored my subjective confidence. This is an in-game brake-pressure adjustment, not the controller calibration or the sensor blend. Assuming linear scaling of the setting, it would reduce maximum commanded pressure by about 2.2%; actual brake torque and lockup threshold still depend on the car and tyres.
+
+This is a reversal of the problem that began the hardware investigation. Previously I struggled to access sufficient peak brake output; now I am managing the usable stopping force and avoiding overbraking in a non-ABS car.
+
+The LMP3 also feels sensitive to low tyre temperature. In the opening two or three laps of a hotlap stint, I need to brake earlier and more gently before I can push confidently. This echoes the temperature-awareness lessons of the WEC LMP2 experiment. The absence of ABS makes errors around the changing lockup threshold more apparent than I am accustomed to in GT3, though actual tyre temperatures and grip have not been isolated in a controlled test. The lesson is to adapt my braking to the available grip rather than apply the same command from the first flying lap onward.
+
+### Cross-class benchmark snapshot — Watkins Glen
+
+| Car / specification | PB | TrackTitan leader deficit |
+| --- | ---: | ---: |
+| Ginetta LMP3 | 1:39.565 | 1.04% |
+| BMW M4 GT3 | 1:45.958 | 1.42% |
+| Oreca 07 WEC | 1:35.738 | 1.46% |
+| Ligier LMP3 | 1:40.374 | 1.57% |
+| Oreca 07 ELMS | 1:32.886 | 1.93% |
+| Ferrari 499P | 1:33.258 | 1.96% |
+
+All six combinations, spanning four modern classes, are now inside 102% of their respective captured leaderboard leaders. The simple mean of the six displayed deficits is 1.56 percentage points (101.56% relative pace). This is a descriptive snapshot, not an equally weighted measure of class difficulty or a controlled performance ranking: LMP3 has two small car-specific populations, session conditions and practice volumes differ, and the GT3 and other prototype benchmarks are retained from different dates.
+
+### Reflection — the invisible coach, revisited
+
+Looking back, my old pedal may have acted as an invisible coach. Its limitations may have encouraged me to develop alternative techniques for generating rotation, preserving momentum and managing vehicle balance. I may have spent months compensating for braking inputs that I believed I was applying but which the simulator was not registering adequately.
+
+With the new pedal, I am rediscovering braking-induced oversteer, reconsidering my brake bias preferences and learning to manage thresholds that were previously difficult to access. The LMP3 experiment reinforces the transition: instead of struggling to generate sufficient braking input, I am adjusting the car's braking capacity and adapting my technique to changing tyre grip.
+
+This interpretation is consistent with my recent experience but does not prove that the hardware limitations caused those earlier skills to develop. I still need repeatable measurements and clean race stints, not simply faster PBs or more easily provoked rotation.
+
+**Core takeaway:** The next stage of my development is to preserve the skills acquired under hardware constraints while learning to exploit the full control range that is now available to me. GT3 remains my competitive discipline; prototypes remain valuable training tools.
