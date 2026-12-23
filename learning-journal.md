@@ -6739,7 +6739,7 @@ The pedal upgrade represents a similar transition. I have not outgrown the need 
 
 After changing to the factory SR-P with the stiffer spring and elastomer, I realized that I had apparently been experiencing what I call "phantom braking" with the modified SR-P Lite: I could feel myself pressing the pedal, but no brake input seemed to register. When input did register, I often found myself jumping straight to approximately 20%, rather than being able to sustain very low values. This is a retrospective observation, not an instrumented measurement of the old pedal's signal.
 
-My new SR-P is configured with a 10% positional sensor / 90% load-cell sensor blend. I can now access the sub-20% range much more intuitively, in addition to the improved peak-braking accessibility documented in the December 21 entry. The position contribution and spring/elastomer arrangement may both help, but I have not isolated their effects.
+On December 21 my new SR-P was configured with a 10% angle (positional) sensor / 90% load-cell sensor blend. At that setting I could access the sub-20% range much more intuitively, in addition to the improved peak-braking accessibility documented in the December 21 entry. The position contribution and spring/elastomer arrangement may both help, but I have not isolated their effects.
 
 | Input range | Previous subjective difficulty | New learning objective |
 | --- | --- | --- |
@@ -6777,10 +6777,13 @@ This reinforces the December 18 observation that I am increasingly driving towar
 
 ### LMP3 — completing the modern class exploration (December 23)
 
-I tried the Ligier JS P325 at Watkins Glen in the morning, then the Ginetta G61-LT-P325 EVO with the aggressive setup.
+On December 23 I changed the SR-P sensor blend to **4% angle sensor / 96% load-cell sensor**, a six-percentage-point reduction in the positional weighting from December 21. This is a sensor blend adjustment, not a change to maximum pedal force calibration or the in-car brake-pressure setting. I have not isolated its effect on lap time or low-input control.
+
+I tried the Ligier JS P325 at Watkins Glen in the morning with the balanced setup, then the Ginetta G61-LT-P325 EVO with the aggressive setup.
 
 | Metric | Ligier JS P325 | Ginetta G61-LT-P325 EVO |
 | --- | ---: | ---: |
+| Setup | Balanced | Aggressive |
 | Recorded laps | 13 | 19 |
 | PB | 1:40.374 | 1:39.565 |
 | Marin Bessiere reference | 1:38.819 | 1:38.538 |
