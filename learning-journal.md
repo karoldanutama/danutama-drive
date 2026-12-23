@@ -6909,3 +6909,74 @@ Monza's right-hand corner entries and apexes make the forward-right sightline re
 Before drawing a conclusion about the Duqueine's handling or suitability, I want to establish a physically appropriate FOV for my display and viewing distance, optimize the virtual seat position for each car, and retest under comparable conditions. I should not assume that simply widening FOV will solve the obstruction. Cockpit visibility and the mental effort needed to acquire braking, apex and traffic references are legitimate considerations for endurance car selection, separate from theoretical lap-time potential.
 
 **Follow-up takeaway:** LMP3 has demonstrated more than single-lap skill transfer. I found the Ginetta sufficiently forgiving in an AI race environment to practise fuel conservation instead of pushing continuously, and the fixed-setup Monza result shows that the competitive solo pace is not confined to Watkins Glen. I still need sustained clean race stints and more evidence before treating LMP3 as a competitive secondary discipline.
+
+### Retrospective follow-up — retesting the original prototype reluctance
+
+#### Historical seat time before December 2026
+
+Reviewing my Coach Dave Delta session history revealed just how little prototype practice I had accumulated before this week's experiments. The dates below use my recollection of the years, since the session-history view displays month and day rather than year.
+
+| Date | Car | Track | Session type | Recorded laps | Best lap |
+| --- | --- | --- | --- | ---: | ---: |
+| 2025-10-02 | Ligier JS P325 | Imola | Race | 24 | 1:41.042 |
+| 2025-10-05 | Ligier JS P325 | Imola | Practice | 49 | 1:40.483 |
+| 2026-06-19 | Ligier JS P325 | Spa | Practice | 7 | 2:17.171 |
+| 2025-10-14 | Oreca 07 ELMS | Spa | Race | 43 | 2:06.582 |
+| 2025-10-14 | Oreca 07 ELMS | Spa | Race | 36 | 2:06.431 |
+| 2025-10-15 | Oreca 07 ELMS | Spa | Race | 12 | 2:06.503 |
+| 2025-10-15 | Oreca 07 ELMS | Spa | Race | 20 | 2:06.244 |
+
+The visible pre-December history amounts to 80 recorded Ligier laps (73 in October 2025 and a brief seven-lap curiosity test in June 2026) and 111 Oreca ELMS laps, all in October 2025. These are recorded session laps, not necessarily valid flying laps, and are limited to the history provided. Excluding the brief June return to LMP3, I had largely left both classes alone for over a year. The December 20–23 tests were therefore not first-ever prototype drives, but a reassessment of my earlier reluctance after substantial intervening GT3 development.
+
+#### A previously overlooked confounder — class-specific pedal presets
+
+In October 2025 I was using the modified MOZA SR-P Lite with the DIY load cell, and I maintained two separate Pit House brake presets depending on the class. The GT3 preset was 45%, while for prototypes I recall using approximately 60–70% resistance. These are historical controller-setting recollections, not independently measured pedal forces.
+
+| Historical controller preset | Full-output input threshold | Relative to 45% GT3 threshold |
+| --- | ---: | ---: |
+| GT3 | 45% | Baseline |
+| Prototype (lower recalled setting) | 60% | 33.3% higher |
+| Prototype (upper recalled setting) | 70% | 55.6% higher |
+
+If the response was linear with no dead zone, a higher endpoint would have required more normalized sensor input for the same virtual brake command. For example:
+
+| Normalized sensor input | 45% endpoint | 60% endpoint | 70% endpoint |
+| --- | ---: | ---: | ---: |
+| 10% | 22% output | 17% output | 14% output |
+| 30% | 67% output | 50% output | 43% output |
+| 45% | 100% output | 75% output | 64% output |
+
+This table is illustrative, not a reconstructed measurement of the old DIY pedal. The actual response curve, dead zone, sensor condition, mounting and physical foot force are not known for those historical sessions. I also cannot establish that the later-discovered phantom braking and low-input issues were already present in October 2025. A higher controller threshold does not itself prove a higher mechanical spring stiffness or a particular kgf requirement.
+
+The distinction matters: back then, switching from GT3 to a prototype meant switching both the car and the brake input mapping. I may have made non-ABS cars more demanding for myself while still developing basic technique. In contrast, the current experiments were conducted after much more GT3 practice and a series of calibration changes, including the factory SR-P upgrade. The current factory SR-P configuration (December 23) is a 55% full-output endpoint and 4% angle / 96% load-cell weighting; it cannot be equated directly to the same percentage on the old DIY pedal.
+
+There is no controlled before/after comparison here. Different circuits, cars, setups, physics versions, driver experience and pedal hardware/configuration all changed. The historical discovery does not establish that the presets caused my earlier reluctance, but it makes that reluctance an incomplete basis for judging the classes today.
+
+#### Ligier qualifying and AI race history — updated benchmark
+
+The expanded Delta session-history view also showed several December 23 Ligier sessions not captured in the earlier TrackTitan snapshot:
+
+| Watkins Glen session | Recorded laps (Delta) | Best lap |
+| --- | ---: | ---: |
+| Practice, 10:58 | 20 | 1:40.374 |
+| Qualifying, 11:32 | 8 | 1:40.191 |
+| Race, 11:47 | 3 | 1:42.163 |
+| Race, 11:55 | 7 | 1:41.934 |
+
+The earlier practice screenshot from TrackTitan reported 13 laps for the 1:40.374 session. Delta reports 20 for that session; the platforms' counting conventions are not established, so these counts should not be added together as separate seat time.
+
+The qualifying PB improves on the earlier practice PB by 0.183s. Using the same previously captured references:
+
+| Reference | Reference lap | Gap to 1:40.191 | Relative pace |
+| --- | ---: | ---: | ---: |
+| Marin Bessiere — Ligier (TrackTitan) | 1:38.819 | 1.372s | 101.39% |
+| Ohne — LMP3 Hotlap/Q | 1:38.350 | 1.841s | 101.87% |
+| Ohne — fastest listed LMP3 (Duqueine D09) | 1:38.030 | 2.161s | 102.20% |
+
+I therefore also crossed the 102% target in the Ligier against Ohne's class-wide Hotlap/Q benchmark, although not against his absolute fastest listed car. The earlier 1:40.374 / P2 of 7 TrackTitan result remains a valid historical snapshot; I have not verified whether the newer qualifying lap was uploaded to that leaderboard or what the updated rank would be. The cross-class table above retains its original TrackTitan snapshot values rather than mixing in an unverified leaderboard update.
+
+#### Reflection — reassessing a preference rather than proving a limitation
+
+My reluctance towards prototypes in October 2025 was real, but it arose under a different skill level and a different driver/pedal interface. After returning to them, my preference for GT3 has been tested again rather than accepted as a fixed limitation. The Hypercar and WEC LMP2 still impose considerable workload in my experience; the LMP3 has turned out to be a more approachable exception, including the Ginetta race sessions with lift-and-coast and the fixed-setup Monza results.
+
+**Retrospective takeaway:** I can now distinguish my earlier experience of a class from a fundamental inability to drive it. The old prototype-specific brake preset may have contributed to the difficulty, but it is one hypothesis among several. GT3 remains my established competitive discipline, while LMP3 is a promising secondary option and the faster prototypes remain useful training tools.
