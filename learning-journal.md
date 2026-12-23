@@ -6779,6 +6779,8 @@ This reinforces the December 18 observation that I am increasingly driving towar
 
 On December 23 I changed the SR-P sensor blend to **4% angle sensor / 96% load-cell sensor**, a six-percentage-point reduction in the positional weighting from December 21. This is a sensor blend adjustment, not a change to maximum pedal force calibration or the in-car brake-pressure setting. I have not isolated its effect on lap time or low-input control.
 
+I also increased the factory SR-P's brake response-curve full-output endpoint (what I refer to as brake resistance) from **52% to 55%**. The December 23 Pit House screenshot confirms a linear input curve ending at x = 55%, y = 100%, together with the 4% angle / 96% load-cell ratio. The previous 52% setting is my reported baseline. This is a three-percentage-point increase in the input required to reach full output, or approximately 5.8% relative to the former endpoint; it is not a measured increase in foot force or mechanical spring stiffness. The change in sensor weighting also means that physical force at a given input cannot be inferred from these percentages alone. These factory SR-P settings are distinct from the earlier modified SR-P Lite calibration history and the Ginetta's in-car brake-pressure change.
+
 I tried the Ligier JS P325 at Watkins Glen in the morning with the balanced setup, then the Ginetta G61-LT-P325 EVO with the aggressive setup.
 
 | Metric | Ligier JS P325 | Ginetta G61-LT-P325 EVO |
